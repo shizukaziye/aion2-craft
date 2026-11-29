@@ -1,70 +1,6 @@
 [
  {
   "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:412055001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Gloves",
-  "value": 321460.69062222226,
-  "text": "Expert's Orichalcum Gloves (tailoring 20): +321.5k per craft, 230% ROI, cost 139.7k, 6 cleared in 4.2h, Splendent 1.40M (2 listed), break-even -372.1k"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:412064001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Boots",
-  "value": 1580905.6490111111,
-  "text": "Artisan's Orichalcum Boots (tailoring 40): +1.58M per craft, 127% ROI, cost 1.24M, 6 cleared in 4.2h, Splendent 12.00M (3 listed), break-even 4.51M"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:412015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Breastplate",
-  "value": 387881.94444444444,
-  "text": "Expert's Orichalcum Breastplate (tailoring 15): +387.9k per craft, 444% ROI, cost 87.3k, 8 cleared in 4h, Splendent 1.80M (1 listed), break-even -36.6k"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:213034001",
-  "type": "recipe",
-  "title": "Artisan's Sapphire Ring",
-  "value": 628994.0613740741,
-  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +629.0k per craft, 47% ROI, cost 1.35M, 24 cleared in 4.2h, Splendent 9.30M (13 listed), break-even 6.02M"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:213035001",
-  "type": "recipe",
-  "title": "Expert's Sapphire Ring",
-  "value": 124223.87917777777,
-  "text": "Expert's Sapphire Ring (jewelcrafting 15): +124.2k per craft, 136% ROI, cost 91.2k, 32 cleared in 4h, Splendent 1000.0k (12 listed), break-even 401.8k"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:213024001",
-  "type": "recipe",
-  "title": "Artisan's Diamond Earrings",
-  "value": 514828.2924259254,
-  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +514.8k per craft, 24% ROI, cost 2.15M, 17 cleared in 4.2h, Splendent 12.00M (8 listed), break-even 9.56M"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "recipe:213015001",
-  "type": "recipe",
-  "title": "Expert's Ruby Necklace",
-  "value": 103066.75226666668,
-  "text": "Expert's Ruby Necklace (jewelcrafting 25): +103.1k per craft, 66% ROI, cost 156.0k, 12 cleared in 4.2h, Splendent 1.40M (6 listed), break-even 712.0k"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
-  "key": "below:610530005",
-  "type": "buy",
-  "title": "Expert's Refining Stone",
-  "value": -16000,
-  "text": "Expert's Refining Stone ask 16.0k (59 listed), under your 55.0k line. Cleared 9,996–17.5k, 167 gone in 4.2h. 5 per Expert's bow or spellbook"
- },
- {
-  "at": "2026-11-13T09:57:54.209Z",
   "key": "below:610530008",
   "type": "buy",
   "title": "Artisan's Refining Stone",
@@ -3998,5 +3934,69 @@
   "title": "Splendent Truth Spellbook",
   "value": -119999,
   "text": "Splendent Truth Spellbook ask 120.0k (20 listed), under your 150.0k line. Cleared –––, 2 gone in 4.3h. Expert's spellbook input, own cost ~186k"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "recipe:412024001",
+  "type": "recipe",
+  "title": "Artisan's Orichalcum Greaves",
+  "value": 337608.65253333305,
+  "text": "Artisan's Orichalcum Greaves (tailoring 30): +337.6k per craft, 27% ROI, cost 1.27M, 5 cleared in 4.2h, Splendent 7.00M (5 listed), break-even 5.40M"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "recipe:412054001",
+  "type": "recipe",
+  "title": "Artisan's Orichalcum Gloves",
+  "value": 775651.5094666665,
+  "text": "Artisan's Orichalcum Gloves (tailoring 35): +775.7k per craft, 107% ROI, cost 723.9k, 11 cleared in 4.2h, Splendent 7.00M (1 listed), break-even 2.83M"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "recipe:213025001",
+  "type": "recipe",
+  "title": "Expert's Diamond Earrings",
+  "value": 120868.44973333331,
+  "text": "Expert's Diamond Earrings (jewelcrafting 20): +120.9k per craft, 97% ROI, cost 124.1k, 10 cleared in 4.2h, Splendent 1.20M (1 listed), break-even 561.0k"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -18000,
+  "text": "Expert's Refining Stone ask 18.0k (48 listed), under your 55.0k line. Cleared 16.7k–19.9k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -93000,
+  "text": "Artisan's Refining Stone ask 93.0k (25 listed), under your 450.0k line. Cleared 75.0k–96.7k, 65 gone in 4.2h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -349,
+  "text": "Refining Stone ask 349 (61 listed), under your 2,200 line. Cleared 429–545, 47 gone in 4.2h."
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -380,
+  "text": "Spiritstone ask 380 (23 listed), under your 3,000 line. Cleared 198–2,999, 27 gone in 4.2h."
+ },
+ {
+  "at": "2026-11-29T10:47:11.039Z",
+  "key": "below:110550014",
+  "type": "buy",
+  "title": "Splendent Truth Spellbook",
+  "value": -119999,
+  "text": "Splendent Truth Spellbook ask 120.0k (16 listed), under your 150.0k line. Cleared –––, 9 gone in 4.2h. Expert's spellbook input, own cost ~186k"
  }
 ]
