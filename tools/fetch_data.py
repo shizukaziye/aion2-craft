@@ -68,7 +68,9 @@ def bake_prices(server):
     while True:
         d = get(f"{EX}/items?sort=name&order=asc&window=24h&limit=200&offset={off}&server={server}")
         if not d:
-            break
+            # a short list would make the missing items look unlisted, so drop the whole run for this server
+            print(f"server {server}: item list fetch failed, keeping existing data/prices_{server}.json")
+            return None
         items += d["items"]
         off += 200
         if off >= d["total"]:
@@ -205,6 +207,8 @@ def main():
             pass
     for s in servers:
         prices = bake_prices(s)
+        if prices is None:
+            continue
         hist = {}
         prev_path = os.path.join(DATA, f"prices_{s}.json")
         prev_hist = {}
