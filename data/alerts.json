@@ -1,80 +1,94 @@
 {
- "at": "2026-11-30T02:17:59.995Z",
+ "at": "2026-11-30T11:53:42.783Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-11-30T01:56:52Z",
+ "baked_at": "2026-11-30T11:42:30Z",
  "current": [
+  {
+   "key": "recipe:111014001",
+   "type": "recipe",
+   "title": "Artisan's Orichalcum Longsword",
+   "value": 758457.7133333329,
+   "text": "Artisan's Orichalcum Longsword (blacksmithing 30): +758.5k per craft, 36% ROI, cost 2.13M, 8 cleared in 4.2h, Splendent 18.00M (3 listed), break-even 9.21M"
+  },
+  {
+   "key": "below:610530005",
+   "type": "buy",
+   "title": "Expert's Refining Stone",
+   "value": -23000,
+   "text": "Expert's Refining Stone ask 23.0k (59 listed), under your 55.0k line. Cleared 18.9k–57.0k, 136 gone in 4.2h. 5 per Expert's bow or spellbook"
+  },
   {
    "key": "below:610530008",
    "type": "buy",
    "title": "Artisan's Refining Stone",
-   "value": -199999,
-   "text": "Artisan's Refining Stone ask 200.0k (33 listed), under your 450.0k line. Cleared 86.0k–96.7k, 80 gone in 4.2h. 5 per Artisan's craft"
+   "value": -98006,
+   "text": "Artisan's Refining Stone ask 98.0k (80 listed), under your 450.0k line. Cleared 86.0k–130.0k, 72 gone in 4.2h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -330,
-   "text": "Refining Stone ask 330 (38 listed), under your 2,200 line. Cleared 300–545, 69 gone in 4.2h."
+   "value": -467,
+   "text": "Refining Stone ask 467 (31 listed), under your 2,200 line. Cleared 300–480, 57 gone in 4.2h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -400,
-   "text": "Spiritstone ask 400 (18 listed), under your 3,000 line. Cleared 350–800, 32 gone in 4.2h."
+   "value": -290,
+   "text": "Spiritstone ask 290 (18 listed), under your 3,000 line. Cleared 350–779, 38 gone in 4.2h."
   },
   {
    "key": "below:110550014",
    "type": "buy",
    "title": "Splendent Truth Spellbook",
    "value": -119999,
-   "text": "Splendent Truth Spellbook ask 120.0k (10 listed), under your 150.0k line. Cleared –––, 16 gone in 4.2h. Expert's spellbook input, own cost ~186k"
-  },
-  {
-   "key": "below:110450014",
-   "type": "buy",
-   "title": "Splendent Yggdrasil Bow",
-   "value": -59800,
-   "text": "Splendent Yggdrasil Bow ask 59.8k (2 listed), under your 120.0k line. Cleared –––, 6 gone in 3.3h. Expert's bow input"
+   "text": "Splendent Truth Spellbook ask 120.0k (8 listed), under your 150.0k line. Cleared –––, 8 gone in 4.2h. Expert's spellbook input, own cost ~186k"
   }
  ],
  "fresh": [
   {
+   "key": "recipe:111014001",
+   "type": "recipe",
+   "title": "Artisan's Orichalcum Longsword",
+   "value": 758457.7133333329,
+   "text": "Artisan's Orichalcum Longsword (blacksmithing 30): +758.5k per craft, 36% ROI, cost 2.13M, 8 cleared in 4.2h, Splendent 18.00M (3 listed), break-even 9.21M"
+  },
+  {
+   "key": "below:610530005",
+   "type": "buy",
+   "title": "Expert's Refining Stone",
+   "value": -23000,
+   "text": "Expert's Refining Stone ask 23.0k (59 listed), under your 55.0k line. Cleared 18.9k–57.0k, 136 gone in 4.2h. 5 per Expert's bow or spellbook"
+  },
+  {
    "key": "below:610530008",
    "type": "buy",
    "title": "Artisan's Refining Stone",
-   "value": -199999,
-   "text": "Artisan's Refining Stone ask 200.0k (33 listed), under your 450.0k line. Cleared 86.0k–96.7k, 80 gone in 4.2h. 5 per Artisan's craft"
+   "value": -98006,
+   "text": "Artisan's Refining Stone ask 98.0k (80 listed), under your 450.0k line. Cleared 86.0k–130.0k, 72 gone in 4.2h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -330,
-   "text": "Refining Stone ask 330 (38 listed), under your 2,200 line. Cleared 300–545, 69 gone in 4.2h."
+   "value": -467,
+   "text": "Refining Stone ask 467 (31 listed), under your 2,200 line. Cleared 300–480, 57 gone in 4.2h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -400,
-   "text": "Spiritstone ask 400 (18 listed), under your 3,000 line. Cleared 350–800, 32 gone in 4.2h."
+   "value": -290,
+   "text": "Spiritstone ask 290 (18 listed), under your 3,000 line. Cleared 350–779, 38 gone in 4.2h."
   },
   {
    "key": "below:110550014",
    "type": "buy",
    "title": "Splendent Truth Spellbook",
    "value": -119999,
-   "text": "Splendent Truth Spellbook ask 120.0k (10 listed), under your 150.0k line. Cleared –––, 16 gone in 4.2h. Expert's spellbook input, own cost ~186k"
-  },
-  {
-   "key": "below:110450014",
-   "type": "buy",
-   "title": "Splendent Yggdrasil Bow",
-   "value": -59800,
-   "text": "Splendent Yggdrasil Bow ask 59.8k (2 listed), under your 120.0k line. Cleared –––, 6 gone in 3.3h. Expert's bow input"
+   "text": "Splendent Truth Spellbook ask 120.0k (8 listed), under your 150.0k line. Cleared –––, 8 gone in 4.2h. Expert's spellbook input, own cost ~186k"
   }
  ]
 }
