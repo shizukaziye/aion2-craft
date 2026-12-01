@@ -1,5 +1,5 @@
 {
- "baked_at": "2026-11-30T11:42:30Z",
+ "baked_at": "2026-12-01T21:15:24Z",
  "source": "https://kisk.app/gathering",
  "materials": {
   "Odyle": {
@@ -21,8 +21,8 @@
      0.006
     ]
    ],
-   "gathers": 1395850,
-   "items": 1737052
+   "gathers": 1493723,
+   "items": 1858868
   },
   "Orichalcum Ore": {
    "tiers": [
@@ -43,18 +43,18 @@
      0.0058
     ]
    ],
-   "gathers": 609204,
-   "items": 719046
+   "gathers": 651166,
+   "items": 768419
   },
   "Yggdrasil Log": {
    "tiers": [
     [
      "Yggdrasil Log",
-     0.75
+     0.76
     ],
     [
      "Fine Yggdrasil Log",
-     0.17
+     0.16
     ],
     [
      "Pure Yggdrasil Log",
@@ -62,11 +62,11 @@
     ],
     [
      "Radiant Yggdrasil Log",
-     0.0059
+     0.0057
     ]
    ],
-   "gathers": 55352,
-   "items": 66868
+   "gathers": 57122,
+   "items": 68870
   },
   "Asvata Log": {
    "tiers": [
@@ -87,8 +87,8 @@
      0.0056
     ]
    ],
-   "gathers": 59874,
-   "items": 70786
+   "gathers": 66008,
+   "items": 78124
   },
   "Sapphire Gemstone": {
    "tiers": [
@@ -106,11 +106,11 @@
     ],
     [
      "Radiant Sapphire Gemstone",
-     0.0057
+     0.0056
     ]
    ],
-   "gathers": 232705,
-   "items": 252887
+   "gathers": 251743,
+   "items": 273454
   },
   "Diamond Gemstone": {
    "tiers": [
@@ -128,11 +128,11 @@
     ],
     [
      "Radiant Diamond Gemstone",
-     0.0048
+     0.0047
     ]
    ],
-   "gathers": 95374,
-   "items": 101505
+   "gathers": 105092,
+   "items": 112065
   },
   "Ruby Gemstone": {
    "tiers": [
@@ -150,25 +150,25 @@
     ],
     [
      "Radiant Ruby Gemstone",
-     0.0049
+     0.005
     ]
    ],
-   "gathers": 132664,
-   "items": 140344
+   "gathers": 141456,
+   "items": 149736
   },
   "Aria": {
    "tiers": [
     [
      "Aria",
-     0.75
+     0.76
     ],
     [
      "Fresh Aria",
      0.22
     ]
    ],
-   "gathers": 38624,
-   "items": 44069
+   "gathers": 41944,
+   "items": 47836
   },
   "Targena": {
    "tiers": [
@@ -178,11 +178,11 @@
     ],
     [
      "Fresh Targena",
-     0.21
+     0.22
     ]
    ],
-   "gathers": 21570,
-   "items": 24466
+   "gathers": 22688,
+   "items": 25723
   },
   "Azpha": {
    "tiers": [
@@ -195,8 +195,8 @@
      0.22
     ]
    ],
-   "gathers": 62394,
-   "items": 73946
+   "gathers": 67452,
+   "items": 79693
   },
   "Calendula": {
    "tiers": [
@@ -209,8 +209,8 @@
      0.21
     ]
    ],
-   "gathers": 30627,
-   "items": 35089
+   "gathers": 32896,
+   "items": 37482
   },
   "Coriolus": {
    "tiers": [
@@ -219,8 +219,8 @@
      0.97
     ]
    ],
-   "gathers": 5032,
-   "items": 7618
+   "gathers": 5285,
+   "items": 7991
   },
   "Kukuru": {
    "tiers": [
@@ -229,8 +229,8 @@
      0.98
     ]
    ],
-   "gathers": 15846,
-   "items": 26845
+   "gathers": 17428,
+   "items": 29740
   },
   "Mela": {
    "tiers": [
@@ -239,8 +239,8 @@
      0.97
     ]
    ],
-   "gathers": 5528,
-   "items": 8170
+   "gathers": 5800,
+   "items": 8592
   },
   "Inina": {
    "tiers": [
@@ -249,8 +249,8 @@
      0.98
     ]
    ],
-   "gathers": 21201,
-   "items": 35368
+   "gathers": 24830,
+   "items": 41519
   },
   "Cypri": {
    "tiers": [
@@ -259,8 +259,8 @@
      0.98
     ]
    ],
-   "gathers": 22784,
-   "items": 39068
+   "gathers": 25365,
+   "items": 43784
   },
   "Morfa": {
    "tiers": [
@@ -269,8 +269,8 @@
      0.98
     ]
    ],
-   "gathers": 4654,
-   "items": 7141
+   "gathers": 5737,
+   "items": 8643
   },
   "Ohkra": {
    "tiers": [
@@ -279,8 +279,8 @@
      0.98
     ]
    ],
-   "gathers": 21140,
-   "items": 35472
+   "gathers": 24496,
+   "items": 40989
   },
   "Raydam": {
    "tiers": [
@@ -289,8 +289,8 @@
      0.97
     ]
    ],
-   "gathers": 9248,
-   "items": 13621
+   "gathers": 10016,
+   "items": 14826
   },
   "Conide": {
    "tiers": [
@@ -299,8 +299,8 @@
      0.98
     ]
    ],
-   "gathers": 40475,
-   "items": 70705
+   "gathers": 45544,
+   "items": 79402
   },
   "Pujery": {
    "tiers": [
@@ -309,8 +309,8 @@
      0.98
     ]
    ],
-   "gathers": 26244,
-   "items": 43583
+   "gathers": 29943,
+   "items": 49402
   }
  }
 }
