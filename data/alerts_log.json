@@ -1,62 +1,6 @@
 [
  {
   "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:311095001",
-  "type": "recipe",
-  "title": "Expert's Truth Orb",
-  "value": 197806.63066666666,
-  "text": "Expert's Truth Orb (alchemy 15): +197.8k per craft, 115% ROI, cost 171.8k, 11 cleared in 4.2h, Splendent 1.70M (20 listed), break-even 663.4k"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:412036001",
-  "type": "recipe",
-  "title": "Orichalcum Helm",
-  "value": 147448.8888,
-  "text": "Orichalcum Helm (tailoring 3): +147.4k per craft, 636% ROI, cost 23.2k, 8 cleared in 4.2h, Splendent 677.1k (2 listed), break-even -97.1k"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:111035001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Dagger",
-  "value": 172522.76666666666,
-  "text": "Expert's Orichalcum Dagger (blacksmithing 15): +172.5k per craft, 79% ROI, cost 218.0k, 6 cleared in 4.2h, Splendent 1.50M (8 listed), break-even 582.1k"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:111085001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Guard",
-  "value": 171859.50266666664,
-  "text": "Expert's Orichalcum Guard (blacksmithing 20): +171.9k per craft, 64% ROI, cost 268.1k, 16 cleared in 4.2h, Splendent 1.85M (30 listed), break-even 1.04M"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:111025001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Greatsword",
-  "value": 153263.96666666667,
-  "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +153.3k per craft, 58% ROI, cost 264.9k, 7 cleared in 3.5h, Splendent 1.50M (5 listed), break-even 774.3k"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:111015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Longsword",
-  "value": 147923.24666666664,
-  "text": "Expert's Orichalcum Longsword (blacksmithing 15): +147.9k per craft, 60% ROI, cost 247.0k, 10 cleared in 4.2h, Splendent 1.99M (16 listed), break-even 1.05M"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
-  "key": "recipe:311055001",
-  "type": "recipe",
-  "title": "Expert's Truth Spellbook",
-  "value": 147191.9554666667,
-  "text": "Expert's Truth Spellbook (alchemy 15): +147.2k per craft, 65% ROI, cost 227.7k, 17 cleared in 4.2h, Splendent 1.70M (23 listed), break-even 1.00M"
- },
- {
-  "at": "2026-11-13T23:56:32.528Z",
   "key": "recipe:412075001",
   "type": "recipe",
   "title": "Expert's Orichalcum Cloak",
@@ -3998,5 +3942,61 @@
   "title": "Splendent Truth Spellbook",
   "value": -119999,
   "text": "Splendent Truth Spellbook ask 120.0k (8 listed), under your 150.0k line. Cleared –––, 8 gone in 4.2h. Expert's spellbook input, own cost ~186k"
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "recipe:311055001",
+  "type": "recipe",
+  "title": "Expert's Truth Spellbook",
+  "value": 105046.85919999995,
+  "text": "Expert's Truth Spellbook (alchemy 15): +105.0k per craft, 49% ROI, cost 213.2k, 7 cleared in 4.2h, Splendent 699.9k (9 listed), break-even 169.3k"
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "recipe:211045001",
+  "type": "recipe",
+  "title": "Expert's Yggdrasil Bow",
+  "value": 152248.21173333324,
+  "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +152.2k per craft, 45% ROI, cost 339.6k, 7 cleared in 3.7h, Splendent 1.89M (2 listed), break-even 1.07M"
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -21884,
+  "text": "Expert's Refining Stone ask 21.9k (19 listed), under your 55.0k line. Cleared 20.0k–28.9k, 121 gone in 4.2h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -129911,
+  "text": "Artisan's Refining Stone ask 129.9k (35 listed), under your 450.0k line. Cleared 79.0k–130.0k, 71 gone in 4.2h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -380,
+  "text": "Refining Stone ask 380 (29 listed), under your 2,200 line. Cleared 300–480, 51 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -287,
+  "text": "Spiritstone ask 287 (6 listed), under your 3,000 line. Cleared 255–288, 31 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-01T02:42:24.804Z",
+  "key": "below:110550014",
+  "type": "buy",
+  "title": "Splendent Truth Spellbook",
+  "value": -49000,
+  "text": "Splendent Truth Spellbook ask 49.0k (11 listed), under your 150.0k line. Cleared –––, 8 gone in 4.2h. Expert's spellbook input, own cost ~186k"
  }
 ]
