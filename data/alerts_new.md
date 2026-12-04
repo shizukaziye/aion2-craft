@@ -1,12 +1,12 @@
-**Nezekan** · data 2026-12-04T09:56:36Z · 8 active, 8 new
+**Nezekan** · data 2026-12-04T19:10:12Z · 8 active, 8 new
 
-- **RECIPE** Expert's Diamond Earrings (jewelcrafting 20): +116.5k per craft, 75% ROI, cost 155.9k, 22 cleared in 4h, Splendent 1.70M (13 listed), break-even 648.2k
-- **RECIPE** Expert's Sapphire Ring (jewelcrafting 15): +214.0k per craft, 159% ROI, cost 134.5k, 14 cleared in 4.2h, Splendent 1.65M (7 listed), break-even 486.9k
-- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +301.0k per craft, 25% ROI, cost 1.22M, 19 cleared in 4h, Splendent 8.30M (7 listed), break-even 5.67M
-- **BUY** Expert's Refining Stone ask 20.0k (40 listed), under your 55.0k line. Cleared 19.5k–24.0k, 95 gone in 4.2h. 5 per Expert's bow or spellbook
-- **BUY** Artisan's Refining Stone ask 145.6k (26 listed), under your 450.0k line. Cleared 96.0k–220.0k, 73 gone in 4.2h. 5 per Artisan's craft
-- **BUY** Refining Stone ask 299 (6 listed), under your 2,200 line. Cleared 300–390, 49 gone in 4.2h.
-- **BUY** Spiritstone ask 600 (2 listed), under your 3,000 line. Cleared 170–600, 26 gone in 3.8h.
-- **BUY** Splendent Truth Spellbook ask 110.0k (4 listed), under your 150.0k line. Cleared –––, 2 gone in 4.2h. Expert's spellbook input, own cost ~186k
+- **RECIPE** Artisan's Orichalcum Pauldrons (tailoring 35): +1.12M per craft, 94% ROI, cost 1.20M, 5 cleared in 4.2h, Splendent 8.00M (2 listed), break-even 2.66M
+- **RECIPE** Expert's Diamond Earrings (jewelcrafting 20): +140.4k per craft, 106% ROI, cost 132.0k, 13 cleared in 4.2h, Splendent 1.50M (23 listed), break-even 535.0k
+- **RECIPE** Expert's Sapphire Ring (jewelcrafting 15): +228.8k per craft, 191% ROI, cost 119.7k, 14 cleared in 4.2h, Splendent 1.50M (14 listed), break-even 416.6k
+- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +520.9k per craft, 48% ROI, cost 1.09M, 16 cleared in 4h, Splendent 8.00M (14 listed), break-even 5.03M
+- **BUY** Expert's Refining Stone ask 18.0k (22 listed), under your 55.0k line. Cleared 17.0k–24.0k, 102 gone in 4.2h. 5 per Expert's bow or spellbook
+- **BUY** Artisan's Refining Stone ask 120.0k (61 listed), under your 450.0k line. Cleared 96.0k–220.0k, 74 gone in 4.2h. 5 per Artisan's craft
+- **BUY** Refining Stone ask 399 (36 listed), under your 2,200 line. Cleared 299–2,000, 41 gone in 4.2h.
+- **BUY** Spiritstone ask 597 (3 listed), under your 3,000 line. Cleared 170–600, 18 gone in 3.8h.
 
 https://shizukaziye.github.io/aion2-craft/#alerts
