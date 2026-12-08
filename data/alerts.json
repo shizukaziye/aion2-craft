@@ -1,80 +1,66 @@
 {
- "at": "2026-12-08T02:17:46.868Z",
+ "at": "2026-12-08T13:25:07.106Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-08T02:08:02Z",
+ "baked_at": "2026-12-08T13:18:55Z",
  "current": [
-  {
-   "key": "recipe:412034001",
-   "type": "recipe",
-   "title": "Artisan's Orichalcum Helm",
-   "value": 458528.37799999956,
-   "text": "Artisan's Orichalcum Helm (tailoring 30): +458.5k per craft, 39% ROI, cost 1.19M, 8 cleared in 4h, Splendent 7.86M (4 listed), break-even 3.83M"
-  },
   {
    "key": "below:610530005",
    "type": "buy",
    "title": "Expert's Refining Stone",
-   "value": -39998,
-   "text": "Expert's Refining Stone ask 40.0k (38 listed), under your 55.0k line. Cleared 20.0k–40.0k, 74 gone in 4h. 5 per Expert's bow or spellbook"
+   "value": -37000,
+   "text": "Expert's Refining Stone ask 37.0k (65 listed), under your 55.0k line. Cleared 20.0k–40.0k, 59 gone in 4h. 5 per Expert's bow or spellbook"
   },
   {
    "key": "below:610530008",
    "type": "buy",
    "title": "Artisan's Refining Stone",
-   "value": -270000,
-   "text": "Artisan's Refining Stone ask 270.0k (12 listed), under your 450.0k line. Cleared 160.0k–210.0k, 59 gone in 4h. 5 per Artisan's craft"
+   "value": -199994,
+   "text": "Artisan's Refining Stone ask 200.0k (29 listed), under your 450.0k line. Cleared 180.0k–295.0k, 39 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -670,
-   "text": "Refining Stone ask 670 (23 listed), under your 2,200 line. Cleared 300–697, 48 gone in 4h."
+   "value": -300,
+   "text": "Refining Stone ask 300 (24 listed), under your 2,200 line. Cleared 300–790, 49 gone in 4h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -395,
-   "text": "Spiritstone ask 395 (7 listed), under your 3,000 line. Cleared 390–508, 19 gone in 4h."
+   "value": -500,
+   "text": "Spiritstone ask 500 (4 listed), under your 3,000 line. Cleared 395–511, 16 gone in 4h."
   }
  ],
  "fresh": [
   {
-   "key": "recipe:412034001",
-   "type": "recipe",
-   "title": "Artisan's Orichalcum Helm",
-   "value": 458528.37799999956,
-   "text": "Artisan's Orichalcum Helm (tailoring 30): +458.5k per craft, 39% ROI, cost 1.19M, 8 cleared in 4h, Splendent 7.86M (4 listed), break-even 3.83M"
-  },
-  {
    "key": "below:610530005",
    "type": "buy",
    "title": "Expert's Refining Stone",
-   "value": -39998,
-   "text": "Expert's Refining Stone ask 40.0k (38 listed), under your 55.0k line. Cleared 20.0k–40.0k, 74 gone in 4h. 5 per Expert's bow or spellbook"
+   "value": -37000,
+   "text": "Expert's Refining Stone ask 37.0k (65 listed), under your 55.0k line. Cleared 20.0k–40.0k, 59 gone in 4h. 5 per Expert's bow or spellbook"
   },
   {
    "key": "below:610530008",
    "type": "buy",
    "title": "Artisan's Refining Stone",
-   "value": -270000,
-   "text": "Artisan's Refining Stone ask 270.0k (12 listed), under your 450.0k line. Cleared 160.0k–210.0k, 59 gone in 4h. 5 per Artisan's craft"
+   "value": -199994,
+   "text": "Artisan's Refining Stone ask 200.0k (29 listed), under your 450.0k line. Cleared 180.0k–295.0k, 39 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -670,
-   "text": "Refining Stone ask 670 (23 listed), under your 2,200 line. Cleared 300–697, 48 gone in 4h."
+   "value": -300,
+   "text": "Refining Stone ask 300 (24 listed), under your 2,200 line. Cleared 300–790, 49 gone in 4h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -395,
-   "text": "Spiritstone ask 395 (7 listed), under your 3,000 line. Cleared 390–508, 19 gone in 4h."
+   "value": -500,
+   "text": "Spiritstone ask 500 (4 listed), under your 3,000 line. Cleared 395–511, 16 gone in 4h."
   }
  ]
 }
