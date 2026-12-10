@@ -1,5 +1,5 @@
 {
- "baked_at": "2026-12-09T12:51:39Z",
+ "baked_at": "2026-12-10T19:49:49Z",
  "source": "https://kisk.app/gathering",
  "materials": {
   "Odyle": {
@@ -21,8 +21,8 @@
      0.006
     ]
    ],
-   "gathers": 1911011,
-   "items": 2384525
+   "gathers": 1989693,
+   "items": 2483614
   },
   "Orichalcum Ore": {
    "tiers": [
@@ -43,8 +43,8 @@
      0.0057
     ]
    ],
-   "gathers": 767075,
-   "items": 904686
+   "gathers": 780877,
+   "items": 921203
   },
   "Yggdrasil Log": {
    "tiers": [
@@ -54,7 +54,7 @@
     ],
     [
      "Fine Yggdrasil Log",
-     0.16
+     0.17
     ],
     [
      "Pure Yggdrasil Log",
@@ -62,11 +62,11 @@
     ],
     [
      "Radiant Yggdrasil Log",
-     0.0055
+     0.0056
     ]
    ],
-   "gathers": 66965,
-   "items": 81244
+   "gathers": 68446,
+   "items": 83010
   },
   "Asvata Log": {
    "tiers": [
@@ -87,8 +87,8 @@
      0.0059
     ]
    ],
-   "gathers": 86573,
-   "items": 103379
+   "gathers": 89574,
+   "items": 107012
   },
   "Sapphire Gemstone": {
    "tiers": [
@@ -102,15 +102,15 @@
     ],
     [
      "Pure Sapphire Gemstone",
-     0.021
+     0.022
     ],
     [
      "Radiant Sapphire Gemstone",
      0.0054
     ]
    ],
-   "gathers": 321059,
-   "items": 349060
+   "gathers": 331962,
+   "items": 360935
   },
   "Diamond Gemstone": {
    "tiers": [
@@ -131,8 +131,8 @@
      0.0047
     ]
    ],
-   "gathers": 145369,
-   "items": 154777
+   "gathers": 152367,
+   "items": 162060
   },
   "Ruby Gemstone": {
    "tiers": [
@@ -146,15 +146,15 @@
     ],
     [
      "Pure Ruby Gemstone",
-     0.021
+     0.022
     ],
     [
      "Radiant Ruby Gemstone",
      0.0051
     ]
    ],
-   "gathers": 190148,
-   "items": 202362
+   "gathers": 194858,
+   "items": 207617
   },
   "Aria": {
    "tiers": [
@@ -167,8 +167,8 @@
      0.22
     ]
    ],
-   "gathers": 55824,
-   "items": 63757
+   "gathers": 57208,
+   "items": 65272
   },
   "Targena": {
    "tiers": [
@@ -181,8 +181,8 @@
      0.21
     ]
    ],
-   "gathers": 24774,
-   "items": 27874
+   "gathers": 25189,
+   "items": 28266
   },
   "Azpha": {
    "tiers": [
@@ -195,8 +195,8 @@
      0.22
     ]
    ],
-   "gathers": 81351,
-   "items": 94975
+   "gathers": 83124,
+   "items": 96835
   },
   "Calendula": {
    "tiers": [
@@ -206,11 +206,11 @@
     ],
     [
      "Fresh Calendula",
-     0.22
+     0.21
     ]
    ],
-   "gathers": 38592,
-   "items": 43914
+   "gathers": 39364,
+   "items": 44603
   },
   "Coriolus": {
    "tiers": [
@@ -219,8 +219,8 @@
      0.97
     ]
    ],
-   "gathers": 6520,
-   "items": 9793
+   "gathers": 6456,
+   "items": 9695
   },
   "Kukuru": {
    "tiers": [
@@ -229,8 +229,8 @@
      0.98
     ]
    ],
-   "gathers": 22976,
-   "items": 39140
+   "gathers": 23462,
+   "items": 39929
   },
   "Mela": {
    "tiers": [
@@ -239,8 +239,8 @@
      0.97
     ]
    ],
-   "gathers": 6610,
-   "items": 9976
+   "gathers": 6504,
+   "items": 9846
   },
   "Inina": {
    "tiers": [
@@ -249,8 +249,8 @@
      0.98
     ]
    ],
-   "gathers": 34251,
-   "items": 57406
+   "gathers": 35788,
+   "items": 60354
   },
   "Cypri": {
    "tiers": [
@@ -259,8 +259,8 @@
      0.98
     ]
    ],
-   "gathers": 29861,
-   "items": 51427
+   "gathers": 31310,
+   "items": 54184
   },
   "Morfa": {
    "tiers": [
@@ -269,8 +269,8 @@
      0.98
     ]
    ],
-   "gathers": 8336,
-   "items": 12576
+   "gathers": 8330,
+   "items": 12573
   },
   "Ohkra": {
    "tiers": [
@@ -279,18 +279,18 @@
      0.98
     ]
    ],
-   "gathers": 32779,
-   "items": 55195
+   "gathers": 34152,
+   "items": 57490
   },
   "Raydam": {
    "tiers": [
     [
      "Raydam",
-     0.98
+     0.97
     ]
    ],
-   "gathers": 12668,
-   "items": 19040
+   "gathers": 13003,
+   "items": 19486
   },
   "Conide": {
    "tiers": [
@@ -299,8 +299,8 @@
      0.98
     ]
    ],
-   "gathers": 57795,
-   "items": 100151
+   "gathers": 57998,
+   "items": 100400
   },
   "Pujery": {
    "tiers": [
@@ -309,8 +309,8 @@
      0.98
     ]
    ],
-   "gathers": 36988,
-   "items": 61174
+   "gathers": 37505,
+   "items": 61821
   }
  }
 }

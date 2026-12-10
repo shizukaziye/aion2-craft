@@ -1,54 +1,6 @@
 [
  {
   "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:412025001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Greaves",
-  "value": 254869.09120000002,
-  "text": "Expert's Orichalcum Greaves (tailoring 15): +254.9k per craft, 93% ROI, cost 273.1k, 6 cleared in 4.2h, Splendent 1.93M (1 listed), break-even 693.2k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Longsword",
-  "value": 308542.31306666665,
-  "text": "Expert's Orichalcum Longsword (blacksmithing 15): +308.5k per craft, 120% ROI, cost 257.9k, 9 cleared in 4.2h, Splendent 2.32M (14 listed), break-even 861.3k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Dagger",
-  "value": 1158207.2543111108,
-  "text": "Artisan's Orichalcum Dagger (blacksmithing 30): +1.16M per craft, 42% ROI, cost 2.73M, 5 cleared in 4.2h, Splendent 20.00M (4 listed), break-even 12.63M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111014001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Longsword",
-  "value": 1136476.7279111105,
-  "text": "Artisan's Orichalcum Longsword (blacksmithing 30): +1.14M per craft, 38% ROI, cost 3.00M, 8 cleared in 4.2h, Splendent 19.10M (9 listed), break-even 13.62M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:211045001",
-  "type": "recipe",
-  "title": "Expert's Yggdrasil Bow",
-  "value": 211764.29706666665,
-  "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +211.8k per craft, 62% ROI, cost 344.3k, 5 cleared in 4.2h, Splendent 2.33M (16 listed), break-even 1.33M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:213024001",
-  "type": "recipe",
-  "title": "Artisan's Diamond Earrings",
-  "value": 739155.358622222,
-  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +739.2k per craft, 43% ROI, cost 1.71M, 11 cleared in 4.2h, Splendent 13.00M (3 listed), break-even 7.75M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
   "key": "recipe:111025001",
   "type": "recipe",
   "title": "Expert's Orichalcum Greatsword",
@@ -3998,5 +3950,53 @@
   "title": "Splendent Truth Spellbook",
   "value": -99999,
   "text": "Splendent Truth Spellbook ask 100.0k (3 listed), under your 150.0k line. Cleared –––, 0 gone in 0.2h. Expert's spellbook input, own cost ~186k"
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "recipe:412075001",
+  "type": "recipe",
+  "title": "Expert's Orichalcum Cloak",
+  "value": 571881.229511111,
+  "text": "Expert's Orichalcum Cloak (tailoring 25): +571.9k per craft, 398% ROI, cost 143.6k, 6 cleared in 4.2h, Splendent 3.00M (3 listed), break-even 229.8k"
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "recipe:111085001",
+  "type": "recipe",
+  "title": "Expert's Orichalcum Guard",
+  "value": 129952.89973333327,
+  "text": "Expert's Orichalcum Guard (blacksmithing 20): +130.0k per craft, 44% ROI, cost 293.7k, 9 cleared in 4.2h, Splendent 1.79M (27 listed), break-even 1.17M"
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -23000,
+  "text": "Expert's Refining Stone ask 23.0k (44 listed), under your 55.0k line. Cleared 25.0k–32.4k, 73 gone in 4.2h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -170000,
+  "text": "Artisan's Refining Stone ask 170.0k (31 listed), under your 450.0k line. Cleared 177.8k–240.0k, 47 gone in 4.2h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -300,
+  "text": "Refining Stone ask 300 (17 listed), under your 2,200 line. Cleared 222–700, 23 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-10T19:55:33.770Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -100,
+  "text": "Spiritstone ask 100 (10 listed), under your 3,000 line. Cleared 150–2,000, 15 gone in 3.5h."
  }
 ]
