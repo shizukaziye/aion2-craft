@@ -1,46 +1,6 @@
 [
  {
   "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111025001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Greatsword",
-  "value": 162376.28426666663,
-  "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +162.4k per craft, 68% ROI, cost 238.9k, 6 cleared in 4.2h, Splendent 1.50M (26 listed), break-even 731.2k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:311054001",
-  "type": "recipe",
-  "title": "Artisan's Truth Spellbook",
-  "value": 705778.2255111113,
-  "text": "Artisan's Truth Spellbook (alchemy 30): +705.8k per craft, 26% ROI, cost 2.76M, 9 cleared in 4.2h, Splendent 14.00M (13 listed), break-even 10.66M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:213015001",
-  "type": "recipe",
-  "title": "Expert's Ruby Necklace",
-  "value": 158506.3752,
-  "text": "Expert's Ruby Necklace (jewelcrafting 25): +158.5k per craft, 100% ROI, cost 158.3k, 14 cleared in 4.2h, Splendent 1.50M (28 listed), break-even 582.8k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111065001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Mace",
-  "value": 141636.97226666665,
-  "text": "Expert's Orichalcum Mace (blacksmithing 15): +141.6k per craft, 61% ROI, cost 233.6k, 11 cleared in 4.2h, Splendent 1.40M (4 listed), break-even 689.4k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:111035001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Dagger",
-  "value": 125387.66666666666,
-  "text": "Expert's Orichalcum Dagger (blacksmithing 15): +125.4k per craft, 61% ROI, cost 205.1k, 8 cleared in 4.2h, Splendent 1.15M (6 listed), break-even 551.3k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
   "key": "recipe:311055001",
   "type": "recipe",
   "title": "Expert's Truth Spellbook",
@@ -3998,5 +3958,45 @@
   "title": "Spiritstone",
   "value": -100,
   "text": "Spiritstone ask 100 (10 listed), under your 3,000 line. Cleared 150–2,000, 15 gone in 3.5h."
+ },
+ {
+  "at": "2026-12-11T10:26:07.079Z",
+  "key": "recipe:213015001",
+  "type": "recipe",
+  "title": "Expert's Ruby Necklace",
+  "value": 129558.77222222221,
+  "text": "Expert's Ruby Necklace (jewelcrafting 25): +129.6k per craft, 56% ROI, cost 232.4k, 8 cleared in 3.5h, Splendent 1.70M (1 listed), break-even 986.6k"
+ },
+ {
+  "at": "2026-12-11T10:26:07.079Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -29000,
+  "text": "Expert's Refining Stone ask 29.0k (41 listed), under your 55.0k line. Cleared 23.0k–28.0k, 93 gone in 4h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-11T10:26:07.079Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -222219,
+  "text": "Artisan's Refining Stone ask 222.2k (25 listed), under your 450.0k line. Cleared 155.6k–200.0k, 55 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-11T10:26:07.079Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -580,
+  "text": "Refining Stone ask 580 (16 listed), under your 2,200 line. Cleared 300–699, 27 gone in 4h."
+ },
+ {
+  "at": "2026-12-11T10:26:07.079Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -880,
+  "text": "Spiritstone ask 880 (11 listed), under your 3,000 line. Cleared 100–999, 22 gone in 4h."
  }
 ]
