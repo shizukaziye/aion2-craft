@@ -1,38 +1,6 @@
 [
  {
   "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:311055001",
-  "type": "recipe",
-  "title": "Expert's Truth Spellbook",
-  "value": 120770.15306666665,
-  "text": "Expert's Truth Spellbook (alchemy 15): +120.8k per craft, 62% ROI, cost 196.0k, 16 cleared in 4.2h, Splendent 1.00M (15 listed), break-even 328.2k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:412074001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Cloak",
-  "value": 825846.5729703703,
-  "text": "Artisan's Orichalcum Cloak (tailoring 40): +825.8k per craft, 77% ROI, cost 1.07M, 6 cleared in 4.2h, Splendent 8.00M (14 listed), break-even 4.09M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:213035001",
-  "type": "recipe",
-  "title": "Expert's Sapphire Ring",
-  "value": 124672.375,
-  "text": "Expert's Sapphire Ring (jewelcrafting 15): +124.7k per craft, 98% ROI, cost 126.7k, 33 cleared in 4.2h, Splendent 1.24M (44 listed), break-even 509.7k"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
-  "key": "recipe:213034001",
-  "type": "recipe",
-  "title": "Artisan's Sapphire Ring",
-  "value": 353859.2291666665,
-  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +353.9k per craft, 27% ROI, cost 1.33M, 21 cleared in 4.2h, Splendent 8.13M (17 listed), break-even 6.07M"
- },
- {
-  "at": "2026-11-16T02:56:16.041Z",
   "key": "below:610530014",
   "type": "buy",
   "title": "Spiritstone",
@@ -3998,5 +3966,37 @@
   "title": "Spiritstone",
   "value": -880,
   "text": "Spiritstone ask 880 (11 listed), under your 3,000 line. Cleared 100–999, 22 gone in 4h."
+ },
+ {
+  "at": "2026-12-12T04:22:58.951Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -44888,
+  "text": "Expert's Refining Stone ask 44.9k (26 listed), under your 55.0k line. Cleared 21.0k–44.9k, 108 gone in 4h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-12T04:22:58.951Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -300000,
+  "text": "Artisan's Refining Stone ask 300.0k (27 listed), under your 450.0k line. Cleared 170.0k–350.0k, 63 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-12T04:22:58.951Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -679,
+  "text": "Refining Stone ask 679 (15 listed), under your 2,200 line. Cleared 295–680, 19 gone in 4h."
+ },
+ {
+  "at": "2026-12-12T04:22:58.951Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -880,
+  "text": "Spiritstone ask 880 (8 listed), under your 3,000 line. Cleared 867–880, 12 gone in 4h."
  }
 ]
