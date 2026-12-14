@@ -1,9 +1,10 @@
-**Nezekan** · data 2026-12-14T01:00:24Z · 5 active, 5 new
+**Nezekan** · data 2026-12-14T15:44:14Z · 6 active, 6 new
 
-- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +469.4k per craft, 30% ROI, cost 1.56M, 9 cleared in 4h, Splendent 10.55M (25 listed), break-even 7.38M
-- **BUY** Expert's Refining Stone ask 37.0k (22 listed), under your 55.0k line. Cleared 30.0k–37.0k, 79 gone in 4h. 5 per Expert's bow or spellbook
-- **BUY** Artisan's Refining Stone ask 240.0k (30 listed), under your 450.0k line. Cleared 200.0k–275.0k, 52 gone in 4h. 5 per Artisan's craft
-- **BUY** Refining Stone ask 629 (11 listed), under your 2,200 line. Cleared 586–665, 22 gone in 4h.
-- **BUY** Spiritstone ask 900 (15 listed), under your 3,000 line. Cleared –––, 14 gone in 4h.
+- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +537.0k per craft, 35% ROI, cost 1.53M, 8 cleared in 4.2h, Splendent 9.50M (27 listed), break-even 6.96M
+- **RECIPE** Expert's Sapphire Ring (jewelcrafting 15): +111.5k per craft, 75% ROI, cost 149.5k, 19 cleared in 4.2h, Splendent 1.36M (11 listed), break-even 672.0k
+- **BUY** Expert's Refining Stone ask 34.9k (41 listed), under your 55.0k line. Cleared 30.0k–37.0k, 110 gone in 4.2h. 5 per Expert's bow or spellbook
+- **BUY** Artisan's Refining Stone ask 225.0k (37 listed), under your 450.0k line. Cleared 200.0k–240.0k, 53 gone in 4.2h. 5 per Artisan's craft
+- **BUY** Refining Stone ask 620 (23 listed), under your 2,200 line. Cleared 586–630, 16 gone in 4.2h.
+- **BUY** Spiritstone ask 666 (14 listed), under your 3,000 line. Cleared 890–899, 7 gone in 4.2h.
 
 https://shizukaziye.github.io/aion2-craft/#alerts
