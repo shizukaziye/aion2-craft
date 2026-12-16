@@ -1,46 +1,6 @@
 [
  {
   "at": "2026-11-16T22:31:02.653Z",
-  "key": "recipe:412044001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Pauldrons",
-  "value": 1138179.7417962963,
-  "text": "Artisan's Orichalcum Pauldrons (tailoring 35): +1.14M per craft, 96% ROI, cost 1.18M, 7 cleared in 4h, Splendent 12.00M (2 listed), break-even 4.61M"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "recipe:412014001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Breastplate",
-  "value": 1477533.1630074072,
-  "text": "Artisan's Orichalcum Breastplate (tailoring 30): +1.48M per craft, 77% ROI, cost 1.92M, 8 cleared in 4.2h, Splendent 14.89M (3 listed), break-even 7.89M"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "recipe:412054001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Gloves",
-  "value": 862837.757037037,
-  "text": "Artisan's Orichalcum Gloves (tailoring 35): +862.8k per craft, 73% ROI, cost 1.19M, 10 cleared in 4.2h, Splendent 9.22M (8 listed), break-even 4.71M"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "recipe:412024001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Greaves",
-  "value": 1041131.4567370368,
-  "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.04M per craft, 64% ROI, cost 1.62M, 8 cleared in 3.8h, Splendent 11.80M (3 listed), break-even 6.52M"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "recipe:412034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Helm",
-  "value": 855564.087396296,
-  "text": "Artisan's Orichalcum Helm (tailoring 30): +855.6k per craft, 80% ROI, cost 1.06M, 10 cleared in 4.2h, Splendent 9.00M (5 listed), break-even 3.45M"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
   "key": "recipe:213034001",
   "type": "recipe",
   "title": "Artisan's Sapphire Ring",
@@ -3998,5 +3958,45 @@
   "title": "Spiritstone",
   "value": -698,
   "text": "Spiritstone ask 698 (18 listed), under your 3,000 line. Cleared 200–895, 14 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-16T06:44:14.475Z",
+  "key": "recipe:213024001",
+  "type": "recipe",
+  "title": "Artisan's Diamond Earrings",
+  "value": 524368.5789814815,
+  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +524.4k per craft, 21% ROI, cost 2.46M, 9 cleared in 4h, Splendent 13.75M (8 listed), break-even 11.22M"
+ },
+ {
+  "at": "2026-12-16T06:44:14.475Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -33790,
+  "text": "Expert's Refining Stone ask 33.8k (10 listed), under your 55.0k line. Cleared 26.0k–33.8k, 79 gone in 4h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-16T06:44:14.475Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -223999,
+  "text": "Artisan's Refining Stone ask 224.0k (45 listed), under your 450.0k line. Cleared 190.0k–300.0k, 57 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-16T06:44:14.475Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -600,
+  "text": "Refining Stone ask 600 (11 listed), under your 2,200 line. Cleared 495–621, 24 gone in 4h."
+ },
+ {
+  "at": "2026-12-16T06:44:14.475Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -600,
+  "text": "Spiritstone ask 600 (19 listed), under your 3,000 line. Cleared 691–699, 14 gone in 4h."
  }
 ]
