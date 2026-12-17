@@ -1,8 +1,6 @@
-**Nezekan** · data 2026-12-17T00:11:42Z · 4 active, 4 new
+**Nezekan** · data 2026-12-17T05:58:13Z · 5 active, 2 new
 
-- **BUY** Expert's Refining Stone ask 40.0k (2 listed), under your 55.0k line. Cleared 26.0k–33.9k, 32 gone in 3.8h. 5 per Expert's bow or spellbook
-- **BUY** Artisan's Refining Stone ask 300.0k (34 listed), under your 450.0k line. Cleared 224.0k–322.2k, 42 gone in 4h. 5 per Artisan's craft
-- **BUY** Refining Stone ask 400 (12 listed), under your 2,200 line. Cleared 500–621, 12 gone in 4h.
-- **BUY** Spiritstone ask 100 (13 listed), under your 3,000 line. Cleared –––, 16 gone in 4h.
+- **RECIPE** Expert's Orichalcum Greatsword (blacksmithing 15): +120.2k per craft, 34% ROI, cost 352.9k, 6 cleared in 2.3h, Splendent 2.00M (1 listed), break-even 1.43M
+- **BUY** Spiritstone ask 600 (8 listed), under your 3,000 line. Cleared 100–600, 21 gone in 4.2h.
 
 https://shizukaziye.github.io/aion2-craft/#alerts

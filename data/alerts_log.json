@@ -1,22 +1,6 @@
 [
  {
   "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:111034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Dagger",
-  "value": 1599089.1465777778,
-  "text": "Artisan's Orichalcum Dagger (blacksmithing 30): +1.60M per craft, 71% ROI, cost 2.25M, 7 cleared in 4.2h, Splendent 18.00M (7 listed), break-even 10.43M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:111014001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Longsword",
-  "value": 974656.5817777775,
-  "text": "Artisan's Orichalcum Longsword (blacksmithing 30): +974.7k per craft, 36% ROI, cost 2.68M, 5 cleared in 4.2h, Splendent 17.00M (13 listed), break-even 12.39M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
   "key": "recipe:213015001",
   "type": "recipe",
   "title": "Expert's Ruby Necklace",
@@ -3998,5 +3982,21 @@
   "title": "Spiritstone",
   "value": -100,
   "text": "Spiritstone ask 100 (13 listed), under your 3,000 line. Cleared –––, 16 gone in 4h."
+ },
+ {
+  "at": "2026-12-17T06:04:37.701Z",
+  "key": "recipe:111025001",
+  "type": "recipe",
+  "title": "Expert's Orichalcum Greatsword",
+  "value": 120165.78880000004,
+  "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +120.2k per craft, 34% ROI, cost 352.9k, 6 cleared in 2.3h, Splendent 2.00M (1 listed), break-even 1.43M"
+ },
+ {
+  "at": "2026-12-17T06:04:37.701Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -600,
+  "text": "Spiritstone ask 600 (8 listed), under your 3,000 line. Cleared 100–600, 21 gone in 4.2h."
  }
 ]
