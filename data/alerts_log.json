@@ -1,37 +1,5 @@
 [
  {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "below:610530008",
-  "type": "buy",
-  "title": "Artisan's Refining Stone",
-  "value": -142219,
-  "text": "Artisan's Refining Stone ask 142.2k (89 listed), under your 450.0k line. Cleared 122.0k–180.0k, 116 gone in 4.2h. 5 per Artisan's craft"
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "below:610530001",
-  "type": "buy",
-  "title": "Refining Stone",
-  "value": -500,
-  "text": "Refining Stone ask 500 (23 listed), under your 2,200 line. Cleared 200–550, 66 gone in 4.2h."
- },
- {
-  "at": "2026-11-16T22:31:02.653Z",
-  "key": "below:610530014",
-  "type": "buy",
-  "title": "Spiritstone",
-  "value": -400,
-  "text": "Spiritstone ask 400 (28 listed), under your 3,000 line. Cleared 196–555, 81 gone in 4.2h."
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:412074001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Cloak",
-  "value": 599448.1552000002,
-  "text": "Artisan's Orichalcum Cloak (tailoring 40): +599.4k per craft, 43% ROI, cost 1.40M, 16 cleared in 4.2h, Splendent 9.20M (3 listed), break-even 5.66M"
- },
- {
   "at": "2026-11-17T04:55:01.181Z",
   "key": "recipe:111034001",
   "type": "recipe",
@@ -3998,5 +3966,37 @@
   "title": "Spiritstone",
   "value": -100,
   "text": "Spiritstone ask 100 (17 listed), under your 3,000 line. Cleared –––, 16 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-17T00:19:20.186Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -40000,
+  "text": "Expert's Refining Stone ask 40.0k (2 listed), under your 55.0k line. Cleared 26.0k–33.9k, 32 gone in 3.8h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-17T00:19:20.186Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -299997,
+  "text": "Artisan's Refining Stone ask 300.0k (34 listed), under your 450.0k line. Cleared 224.0k–322.2k, 42 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-17T00:19:20.186Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -400,
+  "text": "Refining Stone ask 400 (12 listed), under your 2,200 line. Cleared 500–621, 12 gone in 4h."
+ },
+ {
+  "at": "2026-12-17T00:19:20.186Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -100,
+  "text": "Spiritstone ask 100 (13 listed), under your 3,000 line. Cleared –––, 16 gone in 4h."
  }
 ]
