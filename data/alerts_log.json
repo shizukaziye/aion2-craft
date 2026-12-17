@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:412054001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Gloves",
-  "value": 1122103.0162962961,
-  "text": "Artisan's Orichalcum Gloves (tailoring 35): +1.12M per craft, 121% ROI, cost 926.5k, 12 cleared in 4.2h, Splendent 9.89M (3 listed), break-even 3.49M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
   "key": "recipe:412044001",
   "type": "recipe",
   "title": "Artisan's Orichalcum Pauldrons",
@@ -3998,5 +3990,13 @@
   "title": "Spiritstone",
   "value": -599,
   "text": "Spiritstone ask 599 (6 listed), under your 3,000 line. Cleared 100–600, 18 gone in 4h."
+ },
+ {
+  "at": "2026-12-17T18:37:08.511Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -299998,
+  "text": "Artisan's Refining Stone ask 300.0k (22 listed), under your 450.0k line. Cleared 212.5k–320.0k, 54 gone in 4h. 5 per Artisan's craft"
  }
 ]
