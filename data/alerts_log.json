@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:412035001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Helm",
-  "value": 315558.5833333333,
-  "text": "Expert's Orichalcum Helm (tailoring 15): +315.6k per craft, 392% ROI, cost 80.4k, 9 cleared in 4.2h, Splendent 1.46M (7 listed), break-even -69.1k"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
   "key": "recipe:213024001",
   "type": "recipe",
   "title": "Artisan's Diamond Earrings",
@@ -3998,5 +3990,13 @@
   "title": "Spiritstone",
   "value": -600,
   "text": "Spiritstone ask 600 (3 listed), under your 3,000 line. Cleared 100–600, 16 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-18T02:30:11.647Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -250000,
+  "text": "Artisan's Refining Stone ask 250.0k (1 listed), under your 450.0k line. Cleared 212.5k–333.3k, 64 gone in 4h. 5 per Artisan's craft"
  }
 ]
