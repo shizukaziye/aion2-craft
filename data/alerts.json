@@ -1,52 +1,108 @@
 {
- "at": "2026-12-18T09:49:38.267Z",
+ "at": "2026-12-18T16:25:55.376Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-18T09:43:11Z",
+ "baked_at": "2026-12-18T16:18:16Z",
  "current": [
+  {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 663208.2288,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +663.2k per craft, 223% ROI, cost 297.7k, 6 cleared in 3.7h, Splendent 4.20M (8 listed), break-even 959.8k"
+  },
+  {
+   "key": "recipe:311095001",
+   "type": "recipe",
+   "title": "Expert's Truth Orb",
+   "value": 496233.64559999993,
+   "text": "Expert's Truth Orb (alchemy 15): +496.2k per craft, 100% ROI, cost 494.1k, 6 cleared in 2.2h, Splendent 3.00M (2 listed), break-even -360.7k"
+  },
   {
    "key": "below:610530005",
    "type": "buy",
    "title": "Expert's Refining Stone",
-   "value": -49999,
-   "text": "Expert's Refining Stone ask 50.0k (5 listed), under your 55.0k line. Cleared 39.8k–59.0k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
+   "value": -42000,
+   "text": "Expert's Refining Stone ask 42.0k (15 listed), under your 55.0k line. Cleared 43.0k–59.0k, 55 gone in 4h. 5 per Expert's bow or spellbook"
+  },
+  {
+   "key": "below:610530008",
+   "type": "buy",
+   "title": "Artisan's Refining Stone",
+   "value": -424900,
+   "text": "Artisan's Refining Stone ask 424.9k (29 listed), under your 450.0k line. Cleared 250.0k–390.0k, 59 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -1350,
-   "text": "Refining Stone ask 1,350 (7 listed), under your 2,200 line. Cleared –––, 15 gone in 2.8h."
+   "value": -999,
+   "text": "Refining Stone ask 999 (9 listed), under your 2,200 line. Cleared –––, 13 gone in 2.7h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -500,
-   "text": "Spiritstone ask 500 (3 listed), under your 3,000 line. Cleared 598–600, 13 gone in 4.2h."
+   "value": -499,
+   "text": "Spiritstone ask 499 (4 listed), under your 3,000 line. Cleared 598–600, 11 gone in 4h."
+  },
+  {
+   "key": "above:310330013",
+   "type": "sell",
+   "title": "Artisan's Splendent Sapphire Ring",
+   "value": 16900000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 16.90M in the last 3h (ask now 17.50M, 5 listed), over your 12.00M line. sell"
   }
  ],
  "fresh": [
   {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 663208.2288,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +663.2k per craft, 223% ROI, cost 297.7k, 6 cleared in 3.7h, Splendent 4.20M (8 listed), break-even 959.8k"
+  },
+  {
+   "key": "recipe:311095001",
+   "type": "recipe",
+   "title": "Expert's Truth Orb",
+   "value": 496233.64559999993,
+   "text": "Expert's Truth Orb (alchemy 15): +496.2k per craft, 100% ROI, cost 494.1k, 6 cleared in 2.2h, Splendent 3.00M (2 listed), break-even -360.7k"
+  },
+  {
    "key": "below:610530005",
    "type": "buy",
    "title": "Expert's Refining Stone",
-   "value": -49999,
-   "text": "Expert's Refining Stone ask 50.0k (5 listed), under your 55.0k line. Cleared 39.8k–59.0k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
+   "value": -42000,
+   "text": "Expert's Refining Stone ask 42.0k (15 listed), under your 55.0k line. Cleared 43.0k–59.0k, 55 gone in 4h. 5 per Expert's bow or spellbook"
+  },
+  {
+   "key": "below:610530008",
+   "type": "buy",
+   "title": "Artisan's Refining Stone",
+   "value": -424900,
+   "text": "Artisan's Refining Stone ask 424.9k (29 listed), under your 450.0k line. Cleared 250.0k–390.0k, 59 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -1350,
-   "text": "Refining Stone ask 1,350 (7 listed), under your 2,200 line. Cleared –––, 15 gone in 2.8h."
+   "value": -999,
+   "text": "Refining Stone ask 999 (9 listed), under your 2,200 line. Cleared –––, 13 gone in 2.7h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -500,
-   "text": "Spiritstone ask 500 (3 listed), under your 3,000 line. Cleared 598–600, 13 gone in 4.2h."
+   "value": -499,
+   "text": "Spiritstone ask 499 (4 listed), under your 3,000 line. Cleared 598–600, 11 gone in 4h."
+  },
+  {
+   "key": "above:310330013",
+   "type": "sell",
+   "title": "Artisan's Splendent Sapphire Ring",
+   "value": 16900000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 16.90M in the last 3h (ask now 17.50M, 5 listed), over your 12.00M line. sell"
   }
  ]
 }
