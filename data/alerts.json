@@ -1,38 +1,52 @@
 {
- "at": "2026-12-18T02:30:11.647Z",
+ "at": "2026-12-18T09:49:38.267Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-18T02:23:45Z",
+ "baked_at": "2026-12-18T09:43:11Z",
  "current": [
   {
    "key": "below:610530005",
    "type": "buy",
    "title": "Expert's Refining Stone",
-   "value": -54999,
-   "text": "Expert's Refining Stone ask 55.0k (3 listed), under your 55.0k line. Cleared 39.8k–59.0k, 65 gone in 4h. 5 per Expert's bow or spellbook"
+   "value": -49999,
+   "text": "Expert's Refining Stone ask 50.0k (5 listed), under your 55.0k line. Cleared 39.8k–59.0k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
   },
   {
-   "key": "below:610530008",
+   "key": "below:610530001",
    "type": "buy",
-   "title": "Artisan's Refining Stone",
-   "value": -250000,
-   "text": "Artisan's Refining Stone ask 250.0k (1 listed), under your 450.0k line. Cleared 212.5k–333.3k, 64 gone in 4h. 5 per Artisan's craft"
+   "title": "Refining Stone",
+   "value": -1350,
+   "text": "Refining Stone ask 1,350 (7 listed), under your 2,200 line. Cleared –––, 15 gone in 2.8h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -600,
-   "text": "Spiritstone ask 600 (3 listed), under your 3,000 line. Cleared 100–600, 14 gone in 4h."
+   "value": -500,
+   "text": "Spiritstone ask 500 (3 listed), under your 3,000 line. Cleared 598–600, 13 gone in 4.2h."
   }
  ],
  "fresh": [
   {
-   "key": "below:610530008",
+   "key": "below:610530005",
    "type": "buy",
-   "title": "Artisan's Refining Stone",
-   "value": -250000,
-   "text": "Artisan's Refining Stone ask 250.0k (1 listed), under your 450.0k line. Cleared 212.5k–333.3k, 64 gone in 4h. 5 per Artisan's craft"
+   "title": "Expert's Refining Stone",
+   "value": -49999,
+   "text": "Expert's Refining Stone ask 50.0k (5 listed), under your 55.0k line. Cleared 39.8k–59.0k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
+  },
+  {
+   "key": "below:610530001",
+   "type": "buy",
+   "title": "Refining Stone",
+   "value": -1350,
+   "text": "Refining Stone ask 1,350 (7 listed), under your 2,200 line. Cleared –––, 15 gone in 2.8h."
+  },
+  {
+   "key": "below:610530014",
+   "type": "buy",
+   "title": "Spiritstone",
+   "value": -500,
+   "text": "Spiritstone ask 500 (3 listed), under your 3,000 line. Cleared 598–600, 13 gone in 4.2h."
   }
  ]
 }

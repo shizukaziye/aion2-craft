@@ -1,30 +1,6 @@
 [
  {
   "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:213024001",
-  "type": "recipe",
-  "title": "Artisan's Diamond Earrings",
-  "value": 686748.743096296,
-  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +686.7k per craft, 48% ROI, cost 1.43M, 6 cleared in 4.2h, Splendent 10.00M (19 listed), break-even 6.30M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:412024001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Greaves",
-  "value": 1212605.6623777777,
-  "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.21M per craft, 92% ROI, cost 1.32M, 5 cleared in 3.8h, Splendent 11.11M (5 listed), break-even 5.37M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
-  "key": "recipe:412014001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Breastplate",
-  "value": 1456558.7466814814,
-  "text": "Artisan's Orichalcum Breastplate (tailoring 30): +1.46M per craft, 96% ROI, cost 1.51M, 7 cleared in 4.2h, Splendent 13.00M (8 listed), break-even 6.10M"
- },
- {
-  "at": "2026-11-17T04:55:01.181Z",
   "key": "recipe:213034001",
   "type": "recipe",
   "title": "Artisan's Sapphire Ring",
@@ -3998,5 +3974,29 @@
   "title": "Artisan's Refining Stone",
   "value": -250000,
   "text": "Artisan's Refining Stone ask 250.0k (1 listed), under your 450.0k line. Cleared 212.5k–333.3k, 64 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-18T09:49:38.267Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -49999,
+  "text": "Expert's Refining Stone ask 50.0k (5 listed), under your 55.0k line. Cleared 39.8k–59.0k, 68 gone in 4.2h. 5 per Expert's bow or spellbook"
+ },
+ {
+  "at": "2026-12-18T09:49:38.267Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -1350,
+  "text": "Refining Stone ask 1,350 (7 listed), under your 2,200 line. Cleared –––, 15 gone in 2.8h."
+ },
+ {
+  "at": "2026-12-18T09:49:38.267Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -500,
+  "text": "Spiritstone ask 500 (3 listed), under your 3,000 line. Cleared 598–600, 13 gone in 4.2h."
  }
 ]
