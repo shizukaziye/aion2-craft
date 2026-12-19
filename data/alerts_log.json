@@ -1,38 +1,6 @@
 [
  {
   "at": "2026-11-17T23:08:16.719Z",
-  "key": "recipe:213015001",
-  "type": "recipe",
-  "title": "Expert's Ruby Necklace",
-  "value": 180379.5992,
-  "text": "Expert's Ruby Necklace (jewelcrafting 25): +180.4k per craft, 146% ROI, cost 123.7k, 20 cleared in 4.2h, Splendent 1.35M (16 listed), break-even 495.9k"
- },
- {
-  "at": "2026-11-17T23:08:16.719Z",
-  "key": "recipe:211105001",
-  "type": "recipe",
-  "title": "Expert's Yggdrasil Staff",
-  "value": 161444.26666666666,
-  "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +161.4k per craft, 57% ROI, cost 281.1k, 13 cleared in 4.2h, Splendent 2.76M (1 listed), break-even 1.19M"
- },
- {
-  "at": "2026-11-17T23:08:16.719Z",
-  "key": "recipe:311095001",
-  "type": "recipe",
-  "title": "Expert's Truth Orb",
-  "value": 148515.45546666672,
-  "text": "Expert's Truth Orb (alchemy 15): +148.5k per craft, 109% ROI, cost 136.6k, 18 cleared in 4.2h, Splendent 1.28M (20 listed), break-even 496.8k"
- },
- {
-  "at": "2026-11-17T23:08:16.719Z",
-  "key": "recipe:111015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Longsword",
-  "value": 211048.0833333333,
-  "text": "Expert's Orichalcum Longsword (blacksmithing 15): +211.0k per craft, 78% ROI, cost 271.5k, 10 cleared in 4.2h, Splendent 1.70M (17 listed), break-even 700.7k"
- },
- {
-  "at": "2026-11-17T23:08:16.719Z",
   "key": "recipe:213024001",
   "type": "recipe",
   "title": "Artisan's Diamond Earrings",
@@ -3998,5 +3966,37 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 16900000,
   "text": "Artisan's Splendent Sapphire Ring cleared at 16.90M in the last 4h (ask now 13.79M, 12 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-19T17:50:53.644Z",
+  "key": "recipe:111014001",
+  "type": "recipe",
+  "title": "Artisan's Orichalcum Longsword",
+  "value": 1814442.3751999997,
+  "text": "Artisan's Orichalcum Longsword (blacksmithing 30): +1.81M per craft, 39% ROI, cost 4.65M, 5 cleared in 4.2h, Splendent 30.00M (2 listed), break-even 21.41M"
+ },
+ {
+  "at": "2026-12-19T17:50:53.644Z",
+  "key": "recipe:213034001",
+  "type": "recipe",
+  "title": "Artisan's Sapphire Ring",
+  "value": 1048053.7788999998,
+  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +1.05M per craft, 59% ROI, cost 1.77M, 13 cleared in 4.2h, Splendent 13.50M (15 listed), break-even 8.24M"
+ },
+ {
+  "at": "2026-12-19T17:50:53.644Z",
+  "key": "recipe:213025001",
+  "type": "recipe",
+  "title": "Expert's Diamond Earrings",
+  "value": 154444.99713333338,
+  "text": "Expert's Diamond Earrings (jewelcrafting 20): +154.4k per craft, 72% ROI, cost 215.2k, 5 cleared in 4.2h, Splendent 1.80M (2 listed), break-even 918.7k"
+ },
+ {
+  "at": "2026-12-19T17:50:53.644Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -50000,
+  "text": "Expert's Refining Stone ask 50.0k (46 listed), under your 55.0k line. Cleared 40.0k–67.0k, 50 gone in 4.2h. 5 per Expert's bow or spellbook"
  }
 ]
