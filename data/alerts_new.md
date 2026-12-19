@@ -1,8 +1,8 @@
-**Nezekan** · data 2026-12-19T17:42:49Z · 9 active, 4 new
+**Nezekan** · data 2026-12-19T21:24:25Z · 4 active, 4 new
 
-- **RECIPE** Artisan's Orichalcum Longsword (blacksmithing 30): +1.81M per craft, 39% ROI, cost 4.65M, 5 cleared in 4.2h, Splendent 30.00M (2 listed), break-even 21.41M
-- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +1.05M per craft, 59% ROI, cost 1.77M, 13 cleared in 4.2h, Splendent 13.50M (15 listed), break-even 8.24M
-- **RECIPE** Expert's Diamond Earrings (jewelcrafting 20): +154.4k per craft, 72% ROI, cost 215.2k, 5 cleared in 4.2h, Splendent 1.80M (2 listed), break-even 918.7k
-- **BUY** Expert's Refining Stone ask 50.0k (46 listed), under your 55.0k line. Cleared 40.0k–67.0k, 50 gone in 4.2h. 5 per Expert's bow or spellbook
+- **BUY** Artisan's Refining Stone ask 390.0k (45 listed), under your 450.0k line. Cleared 300.0k–420.0k, 51 gone in 4h. 5 per Artisan's craft
+- **BUY** Spiritstone ask 1,221 (3 listed), under your 3,000 line. Cleared –––, 3 gone in 3.2h.
+- **BUY** Splendent Truth Spellbook ask 47.1k (1 listed), under your 150.0k line. Cleared 200.0k–250.0k, 26 gone in 3.7h. Expert's spellbook input, own cost ~186k
+- **SELL** Artisan's Splendent Sapphire Ring cleared at 13.77M in the last 4h (ask now 13.79M, 16 listed), over your 12.00M line. sell
 
 https://shizukaziye.github.io/aion2-craft/#alerts
