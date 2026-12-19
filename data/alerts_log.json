@@ -1,30 +1,6 @@
 [
  {
   "at": "2026-11-17T15:01:00.823Z",
-  "key": "recipe:211105001",
-  "type": "recipe",
-  "title": "Expert's Yggdrasil Staff",
-  "value": 138542.09999999998,
-  "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +138.5k per craft, 49% ROI, cost 282.9k, 10 cleared in 4.2h, Splendent 2.00M (9 listed), break-even 1.19M"
- },
- {
-  "at": "2026-11-17T15:01:00.823Z",
-  "key": "recipe:111085001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Guard",
-  "value": 129228.55039999998,
-  "text": "Expert's Orichalcum Guard (blacksmithing 20): +129.2k per craft, 54% ROI, cost 240.4k, 12 cleared in 4.2h, Splendent 1.60M (36 listed), break-even 988.1k"
- },
- {
-  "at": "2026-11-17T15:01:00.823Z",
-  "key": "recipe:311095001",
-  "type": "recipe",
-  "title": "Expert's Truth Orb",
-  "value": 108904.28880000004,
-  "text": "Expert's Truth Orb (alchemy 15): +108.9k per craft, 62% ROI, cost 176.2k, 18 cleared in 4.2h, Splendent 1.30M (17 listed), break-even 684.4k"
- },
- {
-  "at": "2026-11-17T15:01:00.823Z",
   "key": "recipe:412035001",
   "type": "recipe",
   "title": "Expert's Orichalcum Helm",
@@ -3998,5 +3974,29 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 16900000,
   "text": "Artisan's Splendent Sapphire Ring cleared at 16.90M in the last 3.2h (ask now 13.77M, 18 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-19T06:26:08.207Z",
+  "key": "recipe:213034001",
+  "type": "recipe",
+  "title": "Artisan's Sapphire Ring",
+  "value": 782121.5862259255,
+  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +782.1k per craft, 36% ROI, cost 2.18M, 10 cleared in 3.7h, Splendent 13.80M (11 listed), break-even 10.07M"
+ },
+ {
+  "at": "2026-12-19T06:26:08.207Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -714,
+  "text": "Refining Stone ask 714 (20 listed), under your 2,200 line. Cleared 300–1,499, 12 gone in 4h."
+ },
+ {
+  "at": "2026-12-19T06:26:08.207Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -999,
+  "text": "Spiritstone ask 999 (1 listed), under your 3,000 line. Cleared 100–500, 9 gone in 3.5h."
  }
 ]

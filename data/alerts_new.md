@@ -1,7 +1,7 @@
-**Nezekan** · data 2026-12-19T00:34:30Z · 5 active, 3 new
+**Nezekan** · data 2026-12-19T06:19:02Z · 6 active, 3 new
 
-- **RECIPE** Expert's Orichalcum Mace (blacksmithing 15): +595.1k per craft, 174% ROI, cost 342.6k, 7 cleared in 4h, Splendent 3.99M (13 listed), break-even 1.17M
-- **BUY** Artisan's Refining Stone ask 425.0k (39 listed), under your 450.0k line. Cleared 250.0k–474.0k, 37 gone in 4h. 5 per Artisan's craft
-- **SELL** Artisan's Splendent Sapphire Ring cleared at 16.90M in the last 3.2h (ask now 13.77M, 18 listed), over your 12.00M line. sell
+- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +782.1k per craft, 36% ROI, cost 2.18M, 10 cleared in 3.7h, Splendent 13.80M (11 listed), break-even 10.07M
+- **BUY** Refining Stone ask 714 (20 listed), under your 2,200 line. Cleared 300–1,499, 12 gone in 4h.
+- **BUY** Spiritstone ask 999 (1 listed), under your 3,000 line. Cleared 100–500, 9 gone in 3.5h.
 
 https://shizukaziye.github.io/aion2-craft/#alerts
