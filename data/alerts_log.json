@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-18T14:42:38.375Z",
-  "key": "recipe:111015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Longsword",
-  "value": 118239.5,
-  "text": "Expert's Orichalcum Longsword (blacksmithing 15): +118.2k per craft, 37% ROI, cost 315.8k, 16 cleared in 4.2h, Splendent 1.53M (19 listed), break-even 970.2k"
- },
- {
-  "at": "2026-11-18T14:42:38.375Z",
   "key": "recipe:111025001",
   "type": "recipe",
   "title": "Expert's Orichalcum Greatsword",
@@ -3998,5 +3990,13 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 13789999,
   "text": "Artisan's Splendent Sapphire Ring cleared at 13.79M in the last 4h (ask now 13.50M, 21 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-20T18:35:59.268Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -54998,
+  "text": "Expert's Refining Stone ask 55.0k (12 listed), under your 55.0k line. Cleared 50.0k–85.0k, 71 gone in 4h. 5 per Expert's bow or spellbook"
  }
 ]
