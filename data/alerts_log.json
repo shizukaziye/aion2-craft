@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-17T23:08:16.719Z",
-  "key": "recipe:412034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Helm",
-  "value": 837243.1618037038,
-  "text": "Artisan's Orichalcum Helm (tailoring 30): +837.2k per craft, 80% ROI, cost 1.04M, 5 cleared in 4.2h, Splendent 8.89M (6 listed), break-even 4.92M"
- },
- {
-  "at": "2026-11-17T23:08:16.719Z",
   "key": "recipe:111025001",
   "type": "recipe",
   "title": "Expert's Orichalcum Greatsword",
@@ -3998,5 +3990,13 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 13769994,
   "text": "Artisan's Splendent Sapphire Ring cleared at 13.77M in the last 4h (ask now 13.79M, 16 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-20T01:08:26.941Z",
+  "key": "below:610530005",
+  "type": "buy",
+  "title": "Expert's Refining Stone",
+  "value": -50000,
+  "text": "Expert's Refining Stone ask 50.0k (3 listed), under your 55.0k line. Cleared 50.0k–67.0k, 65 gone in 4h. 5 per Expert's bow or spellbook"
  }
 ]
