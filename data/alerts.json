@@ -1,80 +1,94 @@
 {
- "at": "2026-12-21T02:20:24.604Z",
+ "at": "2026-12-21T09:07:38.974Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-21T02:12:24Z",
+ "baked_at": "2026-12-21T08:59:58Z",
  "current": [
-  {
-   "key": "recipe:213034001",
-   "type": "recipe",
-   "title": "Artisan's Sapphire Ring",
-   "value": 573183.7213333333,
-   "text": "Artisan's Sapphire Ring (jewelcrafting 30): +573.2k per craft, 25% ROI, cost 2.27M, 20 cleared in 4h, Splendent 13.30M (14 listed), break-even 10.59M"
-  },
   {
    "key": "recipe:213035001",
    "type": "recipe",
    "title": "Expert's Sapphire Ring",
-   "value": 110243,
-   "text": "Expert's Sapphire Ring (jewelcrafting 15): +110.2k per craft, 52% ROI, cost 212.9k, 9 cleared in 4h, Splendent 2.50M (17 listed), break-even 978.0k"
+   "value": 220878,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +220.9k per craft, 81% ROI, cost 271.2k, 14 cleared in 4h, Splendent 2.90M (17 listed), break-even 1.25M"
+  },
+  {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 371740.6221333333,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +371.7k per craft, 74% ROI, cost 504.7k, 5 cleared in 4h, Splendent 4.00M (15 listed), break-even 2.24M"
   },
   {
    "key": "below:610530008",
    "type": "buy",
    "title": "Artisan's Refining Stone",
-   "value": -380000,
-   "text": "Artisan's Refining Stone ask 380.0k (33 listed), under your 450.0k line. Cleared 320.0k–419.9k, 66 gone in 4h. 5 per Artisan's craft"
+   "value": -419880,
+   "text": "Artisan's Refining Stone ask 419.9k (24 listed), under your 450.0k line. Cleared 320.0k–419.9k, 50 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -125,
-   "text": "Refining Stone ask 125 (1 listed), under your 2,200 line. Cleared 101–1,199, 14 gone in 2.7h."
+   "value": -1285,
+   "text": "Refining Stone ask 1,285 (3 listed), under your 2,200 line. Cleared 101–560, 9 gone in 2.5h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
-   "value": -999,
-   "text": "Spiritstone ask 999 (10 listed), under your 3,000 line. Cleared 399–1,222, 29 gone in 4h."
-  },
-  {
-   "key": "above:110440012",
-   "type": "sell",
-   "title": "Expert's Splendent Yggdrasil Bow",
-   "value": 5000000,
-   "text": "Expert's Splendent Yggdrasil Bow cleared at 5.00M in the last 4h (ask now 6.00M, 5 listed), over your 3.30M line. sell"
+   "value": -1400,
+   "text": "Spiritstone ask 1,400 (1 listed), under your 3,000 line. Cleared 150–1,400, 25 gone in 4h."
   },
   {
    "key": "above:310330013",
    "type": "sell",
    "title": "Artisan's Splendent Sapphire Ring",
-   "value": 13777777,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 13.78M in the last 4h (ask now 13.30M, 14 listed), over your 12.00M line. sell"
+   "value": 13700000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 13.70M in the last 4h (ask now 13.88M, 8 listed), over your 12.00M line. sell"
   }
  ],
  "fresh": [
   {
-   "key": "recipe:213034001",
-   "type": "recipe",
-   "title": "Artisan's Sapphire Ring",
-   "value": 573183.7213333333,
-   "text": "Artisan's Sapphire Ring (jewelcrafting 30): +573.2k per craft, 25% ROI, cost 2.27M, 20 cleared in 4h, Splendent 13.30M (14 listed), break-even 10.59M"
-  },
-  {
    "key": "recipe:213035001",
    "type": "recipe",
    "title": "Expert's Sapphire Ring",
-   "value": 110243,
-   "text": "Expert's Sapphire Ring (jewelcrafting 15): +110.2k per craft, 52% ROI, cost 212.9k, 9 cleared in 4h, Splendent 2.50M (17 listed), break-even 978.0k"
+   "value": 220878,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +220.9k per craft, 81% ROI, cost 271.2k, 14 cleared in 4h, Splendent 2.90M (17 listed), break-even 1.25M"
+  },
+  {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 371740.6221333333,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +371.7k per craft, 74% ROI, cost 504.7k, 5 cleared in 4h, Splendent 4.00M (15 listed), break-even 2.24M"
+  },
+  {
+   "key": "below:610530008",
+   "type": "buy",
+   "title": "Artisan's Refining Stone",
+   "value": -419880,
+   "text": "Artisan's Refining Stone ask 419.9k (24 listed), under your 450.0k line. Cleared 320.0k–419.9k, 50 gone in 4h. 5 per Artisan's craft"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -125,
-   "text": "Refining Stone ask 125 (1 listed), under your 2,200 line. Cleared 101–1,199, 14 gone in 2.7h."
+   "value": -1285,
+   "text": "Refining Stone ask 1,285 (3 listed), under your 2,200 line. Cleared 101–560, 9 gone in 2.5h."
+  },
+  {
+   "key": "below:610530014",
+   "type": "buy",
+   "title": "Spiritstone",
+   "value": -1400,
+   "text": "Spiritstone ask 1,400 (1 listed), under your 3,000 line. Cleared 150–1,400, 25 gone in 4h."
+  },
+  {
+   "key": "above:310330013",
+   "type": "sell",
+   "title": "Artisan's Splendent Sapphire Ring",
+   "value": 13700000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 13.70M in the last 4h (ask now 13.88M, 8 listed), over your 12.00M line. sell"
   }
  ]
 }
