@@ -1,30 +1,6 @@
 [
  {
   "at": "2026-11-18T22:15:45.360Z",
-  "key": "recipe:412045001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Pauldrons",
-  "value": 263824.78880000004,
-  "text": "Expert's Orichalcum Pauldrons (tailoring 20): +263.8k per craft, 139% ROI, cost 190.3k, 5 cleared in 4.2h, Splendent 1.40M (6 listed), break-even 150.8k"
- },
- {
-  "at": "2026-11-18T22:15:45.360Z",
-  "key": "recipe:412044001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Pauldrons",
-  "value": 728290.8333333333,
-  "text": "Artisan's Orichalcum Pauldrons (tailoring 35): +728.3k per craft, 60% ROI, cost 1.21M, 5 cleared in 4.2h, Splendent 9.00M (10 listed), break-even 5.35M"
- },
- {
-  "at": "2026-11-18T22:15:45.360Z",
-  "key": "recipe:111025001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Greatsword",
-  "value": 136374.8954666666,
-  "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +136.4k per craft, 45% ROI, cost 303.6k, 15 cleared in 4.2h, Splendent 1.45M (22 listed), break-even 804.4k"
- },
- {
-  "at": "2026-11-18T22:15:45.360Z",
   "key": "recipe:213015001",
   "type": "recipe",
   "title": "Expert's Ruby Necklace",
@@ -3998,5 +3974,29 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 13777777,
   "text": "Artisan's Splendent Sapphire Ring cleared at 13.78M in the last 4h (ask now 13.30M, 19 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-21T02:20:24.604Z",
+  "key": "recipe:213034001",
+  "type": "recipe",
+  "title": "Artisan's Sapphire Ring",
+  "value": 573183.7213333333,
+  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +573.2k per craft, 25% ROI, cost 2.27M, 20 cleared in 4h, Splendent 13.30M (14 listed), break-even 10.59M"
+ },
+ {
+  "at": "2026-12-21T02:20:24.604Z",
+  "key": "recipe:213035001",
+  "type": "recipe",
+  "title": "Expert's Sapphire Ring",
+  "value": 110243,
+  "text": "Expert's Sapphire Ring (jewelcrafting 15): +110.2k per craft, 52% ROI, cost 212.9k, 9 cleared in 4h, Splendent 2.50M (17 listed), break-even 978.0k"
+ },
+ {
+  "at": "2026-12-21T02:20:24.604Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -125,
+  "text": "Refining Stone ask 125 (1 listed), under your 2,200 line. Cleared 101–1,199, 14 gone in 2.7h."
  }
 ]
