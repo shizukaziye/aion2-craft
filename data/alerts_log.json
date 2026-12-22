@@ -1,70 +1,6 @@
 [
  {
   "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:111034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Dagger",
-  "value": 1118073.8477777778,
-  "text": "Artisan's Orichalcum Dagger (blacksmithing 30): +1.12M per craft, 54% ROI, cost 2.09M, 5 cleared in 4.2h, Splendent 14.00M (8 listed), break-even 8.71M"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:412054001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Gloves",
-  "value": 897485.2364222221,
-  "text": "Artisan's Orichalcum Gloves (tailoring 35): +897.5k per craft, 86% ROI, cost 1.04M, 5 cleared in 4.2h, Splendent 8.89M (5 listed), break-even 4.25M"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:412074001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Cloak",
-  "value": 856598.6856666667,
-  "text": "Artisan's Orichalcum Cloak (tailoring 40): +856.6k per craft, 108% ROI, cost 790.8k, 5 cleared in 4.2h, Splendent 8.90M (4 listed), break-even 2.84M"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:412055001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Gloves",
-  "value": 187397.87933333335,
-  "text": "Expert's Orichalcum Gloves (tailoring 20): +187.4k per craft, 163% ROI, cost 115.3k, 6 cleared in 4.2h, Splendent 1.20M (4 listed), break-even 312.7k"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:412024001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Greaves",
-  "value": 1062514.4965814815,
-  "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.06M per craft, 81% ROI, cost 1.31M, 7 cleared in 4.2h, Splendent 11.00M (2 listed), break-even 5.47M"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:111025001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Greatsword",
-  "value": 157222.53306666663,
-  "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +157.2k per craft, 89% ROI, cost 176.9k, 8 cleared in 4.2h, Splendent 1.22M (22 listed), break-even 477.8k"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:111035001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Dagger",
-  "value": 154403.54106666666,
-  "text": "Expert's Orichalcum Dagger (blacksmithing 15): +154.4k per craft, 84% ROI, cost 182.8k, 8 cleared in 3.7h, Splendent 1000.0k (10 listed), break-even 268.9k"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:111064001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Mace",
-  "value": 596735.1661777776,
-  "text": "Artisan's Orichalcum Mace (blacksmithing 30): +596.7k per craft, 27% ROI, cost 2.18M, 5 cleared in 4.2h, Splendent 13.90M (10 listed), break-even 9.17M"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
   "key": "recipe:111015001",
   "type": "recipe",
   "title": "Expert's Orichalcum Longsword",
@@ -3998,5 +3934,69 @@
   "title": "Expert's Splendent Yggdrasil Bow",
   "value": 4000000,
   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.00M in the last 4.2h (ask now 6.00M, 6 listed), over your 3.30M line. sell"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "recipe:211105001",
+  "type": "recipe",
+  "title": "Expert's Yggdrasil Staff",
+  "value": 423598.44239999994,
+  "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +423.6k per craft, 78% ROI, cost 543.8k, 5 cleared in 4.2h, Splendent 4.50M (5 listed), break-even 2.35M"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "recipe:213035001",
+  "type": "recipe",
+  "title": "Expert's Sapphire Ring",
+  "value": 167116.0804666667,
+  "text": "Expert's Sapphire Ring (jewelcrafting 15): +167.1k per craft, 71% ROI, cost 234.2k, 24 cleared in 4.2h, Splendent 1.85M (23 listed), break-even 1.01M"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "recipe:213024001",
+  "type": "recipe",
+  "title": "Artisan's Diamond Earrings",
+  "value": 648454.4873555559,
+  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +648.5k per craft, 22% ROI, cost 2.95M, 7 cleared in 4.2h, Splendent 16.43M (5 listed), break-even 12.88M"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "recipe:412074001",
+  "type": "recipe",
+  "title": "Artisan's Orichalcum Cloak",
+  "value": 538774.4190740739,
+  "text": "Artisan's Orichalcum Cloak (tailoring 40): +538.8k per craft, 31% ROI, cost 1.71M, 5 cleared in 4.2h, Splendent 10.65M (3 listed), break-even 8.10M"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -374995,
+  "text": "Artisan's Refining Stone ask 375.0k (10 listed), under your 450.0k line. Cleared 355.6k–399.9k, 79 gone in 4.2h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -698,
+  "text": "Refining Stone ask 698 (22 listed), under your 2,200 line. Cleared 505–828, 18 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -100,
+  "text": "Spiritstone ask 100 (2 listed), under your 3,000 line. Cleared –––, 17 gone in 2.5h."
+ },
+ {
+  "at": "2026-12-22T17:00:02.360Z",
+  "key": "above:110440012",
+  "type": "sell",
+  "title": "Expert's Splendent Yggdrasil Bow",
+  "value": 4000000,
+  "text": "Expert's Splendent Yggdrasil Bow cleared at 4.00M in the last 4.2h (ask now 4.20M, 7 listed), over your 3.30M line. sell"
  }
 ]
