@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-20T03:39:49.493Z",
-  "key": "recipe:111015001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Longsword",
-  "value": 110335.81626666663,
-  "text": "Expert's Orichalcum Longsword (blacksmithing 15): +110.3k per craft, 53% ROI, cost 206.3k, 9 cleared in 4.2h, Splendent 1.20M (22 listed), break-even 676.7k"
- },
- {
-  "at": "2026-11-20T03:39:49.493Z",
   "key": "below:610530005",
   "type": "buy",
   "title": "Expert's Refining Stone",
@@ -3998,5 +3990,13 @@
   "title": "Expert's Splendent Yggdrasil Bow",
   "value": 4000000,
   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.00M in the last 4.2h (ask now 4.20M, 7 listed), over your 3.30M line. sell"
+ },
+ {
+  "at": "2026-12-22T22:07:19.644Z",
+  "key": "recipe:311055001",
+  "type": "recipe",
+  "title": "Expert's Truth Spellbook",
+  "value": 118777.02666666667,
+  "text": "Expert's Truth Spellbook (alchemy 15): +118.8k per craft, 26% ROI, cost 451.5k, 5 cleared in 4h, Splendent 2.40M (9 listed), break-even 1.84M"
  }
 ]
