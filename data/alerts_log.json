@@ -1,61 +1,5 @@
 [
  {
-  "at": "2026-11-20T03:39:49.493Z",
-  "key": "below:610530005",
-  "type": "buy",
-  "title": "Expert's Refining Stone",
-  "value": -9995,
-  "text": "Expert's Refining Stone ask 9,995 (97 listed), under your 55.0k line. Cleared 7,775–17.3k, 92 gone in 4.2h. 5 per Expert's bow or spellbook"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:412024001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Greaves",
-  "value": 407253.83333333326,
-  "text": "Artisan's Orichalcum Greaves (tailoring 30): +407.3k per craft, 21% ROI, cost 1.95M, 10 cleared in 3.7h, Splendent 11.83M (1 listed), break-even 8.47M"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:211044001",
-  "type": "recipe",
-  "title": "Artisan's Yggdrasil Bow",
-  "value": 1026161.4255555551,
-  "text": "Artisan's Yggdrasil Bow (jewelcrafting 30): +1.03M per craft, 40% ROI, cost 2.56M, 6 cleared in 4.2h, Splendent 16.45M (12 listed), break-even 11.59M"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:211045001",
-  "type": "recipe",
-  "title": "Expert's Yggdrasil Bow",
-  "value": 207893.62213333335,
-  "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +207.9k per craft, 81% ROI, cost 256.7k, 9 cleared in 4.2h, Splendent 2.00M (4 listed), break-even 815.7k"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:111065001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Mace",
-  "value": 159617.29173333335,
-  "text": "Expert's Orichalcum Mace (blacksmithing 15): +159.6k per craft, 75% ROI, cost 213.2k, 6 cleared in 4.2h, Splendent 1.20M (20 listed), break-even 443.3k"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:213034001",
-  "type": "recipe",
-  "title": "Artisan's Sapphire Ring",
-  "value": 690414.7658666663,
-  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +690.4k per craft, 64% ROI, cost 1.08M, 19 cleared in 4.2h, Splendent 7.80M (10 listed), break-even 4.53M"
- },
- {
-  "at": "2026-11-20T13:09:16.283Z",
-  "key": "recipe:111034001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Dagger",
-  "value": 661151.6776888887,
-  "text": "Artisan's Orichalcum Dagger (blacksmithing 30): +661.2k per craft, 28% ROI, cost 2.33M, 6 cleared in 4.2h, Splendent 13.70M (9 listed), break-even 9.87M"
- },
- {
   "at": "2026-11-20T13:09:16.283Z",
   "key": "recipe:111024001",
   "type": "recipe",
@@ -3998,5 +3942,61 @@
   "title": "Expert's Truth Spellbook",
   "value": 118777.02666666667,
   "text": "Expert's Truth Spellbook (alchemy 15): +118.8k per craft, 26% ROI, cost 451.5k, 5 cleared in 4h, Splendent 2.40M (9 listed), break-even 1.84M"
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "recipe:213035001",
+  "type": "recipe",
+  "title": "Expert's Sapphire Ring",
+  "value": 171363.3443555556,
+  "text": "Expert's Sapphire Ring (jewelcrafting 15): +171.4k per craft, 73% ROI, cost 236.3k, 15 cleared in 4h, Splendent 1.85M (30 listed), break-even 1.02M"
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "recipe:211105001",
+  "type": "recipe",
+  "title": "Expert's Yggdrasil Staff",
+  "value": 238622.60906666657,
+  "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +238.6k per craft, 40% ROI, cost 602.1k, 9 cleared in 3.8h, Splendent 4.00M (1 listed), break-even 2.63M"
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "recipe:211045001",
+  "type": "recipe",
+  "title": "Expert's Yggdrasil Bow",
+  "value": 209890.4330666666,
+  "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +209.9k per craft, 31% ROI, cost 678.6k, 7 cleared in 4h, Splendent 4.20M (4 listed), break-even 3.01M"
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "below:610530008",
+  "type": "buy",
+  "title": "Artisan's Refining Stone",
+  "value": -399888,
+  "text": "Artisan's Refining Stone ask 399.9k (22 listed), under your 450.0k line. Cleared 355.6k–399.9k, 77 gone in 4h. 5 per Artisan's craft"
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -827,
+  "text": "Refining Stone ask 827 (14 listed), under your 2,200 line. Cleared 495–828, 34 gone in 4h."
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -100,
+  "text": "Spiritstone ask 100 (5 listed), under your 3,000 line. Cleared 100–699, 15 gone in 2.2h."
+ },
+ {
+  "at": "2026-12-23T02:33:44.647Z",
+  "key": "above:110440012",
+  "type": "sell",
+  "title": "Expert's Splendent Yggdrasil Bow",
+  "value": 4000000,
+  "text": "Expert's Splendent Yggdrasil Bow cleared at 4.00M in the last 4h (ask now 4.20M, 4 listed), over your 3.30M line. sell"
  }
 ]
