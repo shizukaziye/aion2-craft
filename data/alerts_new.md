@@ -1,6 +1,9 @@
-**Nezekan** · data 2026-12-24T23:30:07Z · 5 active, 2 new
+**Nezekan** · data 2026-12-25T06:11:27Z · 5 active, 5 new
 
-- **RECIPE** Expert's Ruby Necklace (jewelcrafting 25): +199.5k per craft, 60% ROI, cost 331.7k, 14 cleared in 4h, Splendent 2.89M (7 listed), break-even 1.28M
-- **RECIPE** Expert's Yggdrasil Bow (jewelcrafting 15): +314.8k per craft, 57% ROI, cost 555.4k, 8 cleared in 4h, Splendent 4.00M (5 listed), break-even 2.51M
+- **RECIPE** Expert's Ruby Necklace (jewelcrafting 25): +169.8k per craft, 47% ROI, cost 360.8k, 12 cleared in 4h, Splendent 2.89M (6 listed), break-even 1.42M
+- **RECIPE** Expert's Orichalcum Guard (blacksmithing 20): +171.0k per craft, 37% ROI, cost 466.8k, 9 cleared in 3.5h, Splendent 2.90M (5 listed), break-even 2.09M
+- **BUY** Refining Stone ask 734 (8 listed), under your 2,200 line. Cleared 733–826, 19 gone in 4h.
+- **BUY** Splendent Yggdrasil Bow ask 59.8k (3 listed), under your 120.0k line. Cleared –––, 0 gone in 0.7h. Expert's bow input
+- **SELL** Artisan's Splendent Sapphire Ring cleared at 15.50M in the last 3.8h (ask now 15.80M, 17 listed), over your 12.00M line. sell
 
 https://shizukaziye.github.io/aion2-craft/#alerts
