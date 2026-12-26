@@ -1,38 +1,23 @@
 {
- "at": "2026-12-26T13:23:28.418Z",
+ "at": "2026-12-26T18:18:37.677Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-26T13:14:54Z",
+ "baked_at": "2026-12-26T18:11:36Z",
  "current": [
   {
    "key": "above:110440012",
    "type": "sell",
    "title": "Expert's Splendent Yggdrasil Bow",
    "value": 3900000,
-   "text": "Expert's Splendent Yggdrasil Bow cleared at 3.90M in the last 2.2h (ask now 4.10M, 1 listed), over your 3.30M line. sell"
+   "text": "Expert's Splendent Yggdrasil Bow cleared at 3.90M in the last 1.7h (ask now –, 0 listed), over your 3.30M line. sell"
   },
   {
    "key": "above:310330013",
    "type": "sell",
    "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14231451,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.23M in the last 4h (ask now 14.45M, 17 listed), over your 12.00M line. sell"
+   "value": 14450000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.45M in the last 4h (ask now 14.50M, 19 listed), over your 12.00M line. sell"
   }
  ],
- "fresh": [
-  {
-   "key": "above:110440012",
-   "type": "sell",
-   "title": "Expert's Splendent Yggdrasil Bow",
-   "value": 3900000,
-   "text": "Expert's Splendent Yggdrasil Bow cleared at 3.90M in the last 2.2h (ask now 4.10M, 1 listed), over your 3.30M line. sell"
-  },
-  {
-   "key": "above:310330013",
-   "type": "sell",
-   "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14231451,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.23M in the last 4h (ask now 14.45M, 17 listed), over your 12.00M line. sell"
-  }
- ]
+ "fresh": []
 }
