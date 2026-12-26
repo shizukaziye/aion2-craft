@@ -1,22 +1,6 @@
 [
  {
   "at": "2026-11-22T07:20:35.483Z",
-  "key": "recipe:412024001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Greaves",
-  "value": 674790.7562666663,
-  "text": "Artisan's Orichalcum Greaves (tailoring 30): +674.8k per craft, 35% ROI, cost 1.94M, 5 cleared in 4.2h, Splendent 11.22M (6 listed), break-even 8.03M"
- },
- {
-  "at": "2026-11-22T07:20:35.483Z",
-  "key": "recipe:211104001",
-  "type": "recipe",
-  "title": "Artisan's Yggdrasil Staff",
-  "value": 911372.6797777778,
-  "text": "Artisan's Yggdrasil Staff (jewelcrafting 30): +911.4k per craft, 39% ROI, cost 2.31M, 8 cleared in 4.2h, Splendent 15.00M (6 listed), break-even 10.68M"
- },
- {
-  "at": "2026-11-22T07:20:35.483Z",
   "key": "recipe:311054001",
   "type": "recipe",
   "title": "Artisan's Truth Spellbook",
@@ -3998,5 +3982,21 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 15500000,
   "text": "Artisan's Splendent Sapphire Ring cleared at 15.50M in the last 4h (ask now 14.00M, 23 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-26T13:23:28.418Z",
+  "key": "above:110440012",
+  "type": "sell",
+  "title": "Expert's Splendent Yggdrasil Bow",
+  "value": 3900000,
+  "text": "Expert's Splendent Yggdrasil Bow cleared at 3.90M in the last 2.2h (ask now 4.10M, 1 listed), over your 3.30M line. sell"
+ },
+ {
+  "at": "2026-12-26T13:23:28.418Z",
+  "key": "above:310330013",
+  "type": "sell",
+  "title": "Artisan's Splendent Sapphire Ring",
+  "value": 14231451,
+  "text": "Artisan's Splendent Sapphire Ring cleared at 14.23M in the last 4h (ask now 14.45M, 17 listed), over your 12.00M line. sell"
  }
 ]
