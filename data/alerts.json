@@ -1,80 +1,52 @@
 {
- "at": "2026-12-27T16:25:39.404Z",
+ "at": "2026-12-27T20:53:07.168Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-27T16:16:17Z",
+ "baked_at": "2026-12-27T20:47:13Z",
  "current": [
+  {
+   "key": "recipe:213035001",
+   "type": "recipe",
+   "title": "Expert's Sapphire Ring",
+   "value": 287202.77115555556,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +287.2k per craft, 138% ROI, cost 208.1k, 17 cleared in 4.2h, Splendent 2.30M (16 listed), break-even 940.1k"
+  },
   {
    "key": "recipe:412024001",
    "type": "recipe",
    "title": "Artisan's Orichalcum Greaves",
-   "value": 1196699.7574814819,
-   "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.20M per craft, 40% ROI, cost 3.03M, 5 cleared in 4h, Splendent 21.00M (3 listed), break-even 14.33M"
+   "value": 1119387.5445185192,
+   "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.12M per craft, 36% ROI, cost 3.10M, 5 cleared in 4.2h, Splendent 21.00M (3 listed), break-even 14.70M"
   },
   {
    "key": "recipe:412075001",
    "type": "recipe",
    "title": "Expert's Orichalcum Cloak",
-   "value": 149661.72177777777,
-   "text": "Expert's Orichalcum Cloak (tailoring 25): +149.7k per craft, 57% ROI, cost 262.2k, 6 cleared in 4h, Splendent 1.95M (6 listed), break-even 1.24M"
+   "value": 143566.91622222227,
+   "text": "Expert's Orichalcum Cloak (tailoring 25): +143.6k per craft, 54% ROI, cost 268.3k, 7 cleared in 4.2h, Splendent 1.95M (3 listed), break-even 1.27M"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -1300,
-   "text": "Refining Stone ask 1,300 (34 listed), under your 2,200 line. Cleared 101–18.9k, 5 gone in 3.7h."
-  },
-  {
-   "key": "below:610530014",
-   "type": "buy",
-   "title": "Spiritstone",
-   "value": -888,
-   "text": "Spiritstone ask 888 (10 listed), under your 3,000 line. Cleared 1,499–9,855, 4 gone in 4h."
+   "value": -1297,
+   "text": "Refining Stone ask 1,297 (37 listed), under your 2,200 line. Cleared 1,200–18.9k, 4 gone in 4.2h."
   },
   {
    "key": "above:310330013",
    "type": "sell",
    "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14000000,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.00M in the last 4h (ask now 14.20M, 15 listed), over your 12.00M line. sell"
+   "value": 14100000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.10M in the last 4.2h (ask now 14.50M, 6 listed), over your 12.00M line. sell"
   }
  ],
  "fresh": [
   {
-   "key": "recipe:412024001",
+   "key": "recipe:213035001",
    "type": "recipe",
-   "title": "Artisan's Orichalcum Greaves",
-   "value": 1196699.7574814819,
-   "text": "Artisan's Orichalcum Greaves (tailoring 30): +1.20M per craft, 40% ROI, cost 3.03M, 5 cleared in 4h, Splendent 21.00M (3 listed), break-even 14.33M"
-  },
-  {
-   "key": "recipe:412075001",
-   "type": "recipe",
-   "title": "Expert's Orichalcum Cloak",
-   "value": 149661.72177777777,
-   "text": "Expert's Orichalcum Cloak (tailoring 25): +149.7k per craft, 57% ROI, cost 262.2k, 6 cleared in 4h, Splendent 1.95M (6 listed), break-even 1.24M"
-  },
-  {
-   "key": "below:610530001",
-   "type": "buy",
-   "title": "Refining Stone",
-   "value": -1300,
-   "text": "Refining Stone ask 1,300 (34 listed), under your 2,200 line. Cleared 101–18.9k, 5 gone in 3.7h."
-  },
-  {
-   "key": "below:610530014",
-   "type": "buy",
-   "title": "Spiritstone",
-   "value": -888,
-   "text": "Spiritstone ask 888 (10 listed), under your 3,000 line. Cleared 1,499–9,855, 4 gone in 4h."
-  },
-  {
-   "key": "above:310330013",
-   "type": "sell",
-   "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14000000,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.00M in the last 4h (ask now 14.20M, 15 listed), over your 12.00M line. sell"
+   "title": "Expert's Sapphire Ring",
+   "value": 287202.77115555556,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +287.2k per craft, 138% ROI, cost 208.1k, 17 cleared in 4.2h, Splendent 2.30M (16 listed), break-even 940.1k"
   }
  ]
 }
