@@ -1,5 +1,5 @@
 {
- "baked_at": "2026-12-27T01:35:04Z",
+ "baked_at": "2026-12-28T08:17:50Z",
  "source": "https://kisk.app/gathering",
  "materials": {
   "Odyle": {
@@ -21,8 +21,8 @@
      0.0061
     ]
    ],
-   "gathers": 1993114,
-   "items": 2495498
+   "gathers": 1985433,
+   "items": 2487055
   },
   "Orichalcum Ore": {
    "tiers": [
@@ -40,11 +40,11 @@
     ],
     [
      "Radiant Orichalcum Ore",
-     0.0057
+     0.0056
     ]
    ],
-   "gathers": 831194,
-   "items": 980231
+   "gathers": 848954,
+   "items": 1001398
   },
   "Yggdrasil Log": {
    "tiers": [
@@ -65,8 +65,8 @@
      0.0056
     ]
    ],
-   "gathers": 69579,
-   "items": 85023
+   "gathers": 71079,
+   "items": 87071
   },
   "Asvata Log": {
    "tiers": [
@@ -87,8 +87,8 @@
      0.0058
     ]
    ],
-   "gathers": 98706,
-   "items": 117669
+   "gathers": 99831,
+   "items": 119029
   },
   "Sapphire Gemstone": {
    "tiers": [
@@ -109,8 +109,8 @@
      0.0051
     ]
    ],
-   "gathers": 356843,
-   "items": 388374
+   "gathers": 362327,
+   "items": 394356
   },
   "Diamond Gemstone": {
    "tiers": [
@@ -131,8 +131,8 @@
      0.0049
     ]
    ],
-   "gathers": 174230,
-   "items": 185427
+   "gathers": 176930,
+   "items": 188330
   },
   "Ruby Gemstone": {
    "tiers": [
@@ -153,8 +153,8 @@
      0.0052
     ]
    ],
-   "gathers": 220344,
-   "items": 235156
+   "gathers": 221747,
+   "items": 236658
   },
   "Aria": {
    "tiers": [
@@ -167,8 +167,8 @@
      0.22
     ]
    ],
-   "gathers": 58730,
-   "items": 67467
+   "gathers": 58663,
+   "items": 67350
   },
   "Targena": {
    "tiers": [
@@ -181,8 +181,8 @@
      0.21
     ]
    ],
-   "gathers": 16942,
-   "items": 18665
+   "gathers": 16768,
+   "items": 18523
   },
   "Azpha": {
    "tiers": [
@@ -195,22 +195,22 @@
      0.21
     ]
    ],
-   "gathers": 81117,
-   "items": 91966
+   "gathers": 80902,
+   "items": 91722
   },
   "Calendula": {
    "tiers": [
     [
      "Calendula",
-     0.76
+     0.77
     ],
     [
      "Fresh Calendula",
      0.21
     ]
    ],
-   "gathers": 36577,
-   "items": 40451
+   "gathers": 35756,
+   "items": 39472
   },
   "Coriolus": {
    "tiers": [
@@ -219,8 +219,8 @@
      0.97
     ]
    ],
-   "gathers": 4674,
-   "items": 7001
+   "gathers": 4661,
+   "items": 6980
   },
   "Kukuru": {
    "tiers": [
@@ -229,8 +229,8 @@
      0.98
     ]
    ],
-   "gathers": 21941,
-   "items": 37261
+   "gathers": 21267,
+   "items": 35967
   },
   "Mela": {
    "tiers": [
@@ -239,8 +239,8 @@
      0.97
     ]
    ],
-   "gathers": 5657,
-   "items": 8464
+   "gathers": 5731,
+   "items": 8534
   },
   "Inina": {
    "tiers": [
@@ -249,8 +249,8 @@
      0.98
     ]
    ],
-   "gathers": 35746,
-   "items": 61503
+   "gathers": 35069,
+   "items": 60485
   },
   "Cypri": {
    "tiers": [
@@ -259,8 +259,8 @@
      0.98
     ]
    ],
-   "gathers": 29145,
-   "items": 51110
+   "gathers": 28754,
+   "items": 50418
   },
   "Morfa": {
    "tiers": [
@@ -269,8 +269,8 @@
      0.98
     ]
    ],
-   "gathers": 9404,
-   "items": 14493
+   "gathers": 9502,
+   "items": 14612
   },
   "Ohkra": {
    "tiers": [
@@ -279,8 +279,8 @@
      0.98
     ]
    ],
-   "gathers": 34442,
-   "items": 59208
+   "gathers": 34059,
+   "items": 58825
   },
   "Raydam": {
    "tiers": [
@@ -289,8 +289,8 @@
      0.97
     ]
    ],
-   "gathers": 10272,
-   "items": 15707
+   "gathers": 10162,
+   "items": 15524
   },
   "Conide": {
    "tiers": [
@@ -299,8 +299,8 @@
      0.98
     ]
    ],
-   "gathers": 55562,
-   "items": 95096
+   "gathers": 56913,
+   "items": 97135
   },
   "Pujery": {
    "tiers": [
@@ -309,8 +309,8 @@
      0.98
     ]
    ],
-   "gathers": 33845,
-   "items": 56248
+   "gathers": 33497,
+   "items": 55728
   }
  }
 }
