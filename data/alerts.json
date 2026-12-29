@@ -1,94 +1,108 @@
 {
- "at": "2026-12-28T20:12:16.041Z",
+ "at": "2026-12-29T03:05:36.875Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2026-12-28T20:04:42Z",
+ "baked_at": "2026-12-29T02:59:36Z",
  "current": [
-  {
-   "key": "recipe:111065001",
-   "type": "recipe",
-   "title": "Expert's Orichalcum Mace",
-   "value": 121275.5151999999,
-   "text": "Expert's Orichalcum Mace (blacksmithing 15): +121.3k per craft, 22% ROI, cost 544.0k, 9 cleared in 4h, Splendent 3.50M (7 listed), break-even 2.13M"
-  },
   {
    "key": "recipe:111025001",
    "type": "recipe",
    "title": "Expert's Orichalcum Greatsword",
-   "value": 115983.16000000003,
-   "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +116.0k per craft, 22% ROI, cost 517.6k, 9 cleared in 4h, Splendent 4.00M (7 listed), break-even 2.45M"
+   "value": 357736.53013333335,
+   "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +357.7k per craft, 73% ROI, cost 487.1k, 6 cleared in 4.2h, Splendent 4.00M (7 listed), break-even 2.31M"
+  },
+  {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 255384.15253333328,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +255.4k per craft, 50% ROI, cost 513.4k, 9 cleared in 4.2h, Splendent 3.20M (10 listed), break-even 1.99M"
+  },
+  {
+   "key": "recipe:213025001",
+   "type": "recipe",
+   "title": "Expert's Diamond Earrings",
+   "value": 130857.27333333332,
+   "text": "Expert's Diamond Earrings (jewelcrafting 20): +130.9k per craft, 39% ROI, cost 333.5k, 15 cleared in 4.2h, Splendent 2.80M (2 listed), break-even 1.31M"
   },
   {
    "key": "recipe:211045001",
    "type": "recipe",
    "title": "Expert's Yggdrasil Bow",
-   "value": 253232.54166666663,
-   "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +253.2k per craft, 38% ROI, cost 665.5k, 7 cleared in 4h, Splendent 4.40M (11 listed), break-even 3.00M"
+   "value": 275133.2166666667,
+   "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +275.1k per craft, 43% ROI, cost 636.0k, 5 cleared in 4.2h, Splendent 4.40M (9 listed), break-even 2.90M"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -990,
-   "text": "Refining Stone ask 990 (42 listed), under your 2,200 line. Cleared –––, 26 gone in 4h."
+   "value": -899,
+   "text": "Refining Stone ask 899 (44 listed), under your 2,200 line. Cleared –––, 26 gone in 4.2h."
   },
   {
    "key": "above:110440012",
    "type": "sell",
    "title": "Expert's Splendent Yggdrasil Bow",
    "value": 4200000,
-   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.20M in the last 4h (ask now 4.40M, 11 listed), over your 3.30M line. sell"
+   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.20M in the last 4.2h (ask now 4.40M, 9 listed), over your 3.30M line. sell"
   },
   {
    "key": "above:310330013",
    "type": "sell",
    "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14600000,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.60M in the last 4h (ask now 12.22M, 13 listed), over your 12.00M line. sell"
+   "value": 14429999,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.43M in the last 4.2h (ask now 13.00M, 10 listed), over your 12.00M line. sell"
   }
  ],
  "fresh": [
   {
-   "key": "recipe:111065001",
-   "type": "recipe",
-   "title": "Expert's Orichalcum Mace",
-   "value": 121275.5151999999,
-   "text": "Expert's Orichalcum Mace (blacksmithing 15): +121.3k per craft, 22% ROI, cost 544.0k, 9 cleared in 4h, Splendent 3.50M (7 listed), break-even 2.13M"
-  },
-  {
    "key": "recipe:111025001",
    "type": "recipe",
    "title": "Expert's Orichalcum Greatsword",
-   "value": 115983.16000000003,
-   "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +116.0k per craft, 22% ROI, cost 517.6k, 9 cleared in 4h, Splendent 4.00M (7 listed), break-even 2.45M"
+   "value": 357736.53013333335,
+   "text": "Expert's Orichalcum Greatsword (blacksmithing 15): +357.7k per craft, 73% ROI, cost 487.1k, 6 cleared in 4.2h, Splendent 4.00M (7 listed), break-even 2.31M"
+  },
+  {
+   "key": "recipe:111065001",
+   "type": "recipe",
+   "title": "Expert's Orichalcum Mace",
+   "value": 255384.15253333328,
+   "text": "Expert's Orichalcum Mace (blacksmithing 15): +255.4k per craft, 50% ROI, cost 513.4k, 9 cleared in 4.2h, Splendent 3.20M (10 listed), break-even 1.99M"
+  },
+  {
+   "key": "recipe:213025001",
+   "type": "recipe",
+   "title": "Expert's Diamond Earrings",
+   "value": 130857.27333333332,
+   "text": "Expert's Diamond Earrings (jewelcrafting 20): +130.9k per craft, 39% ROI, cost 333.5k, 15 cleared in 4.2h, Splendent 2.80M (2 listed), break-even 1.31M"
   },
   {
    "key": "recipe:211045001",
    "type": "recipe",
    "title": "Expert's Yggdrasil Bow",
-   "value": 253232.54166666663,
-   "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +253.2k per craft, 38% ROI, cost 665.5k, 7 cleared in 4h, Splendent 4.40M (11 listed), break-even 3.00M"
+   "value": 275133.2166666667,
+   "text": "Expert's Yggdrasil Bow (jewelcrafting 15): +275.1k per craft, 43% ROI, cost 636.0k, 5 cleared in 4.2h, Splendent 4.40M (9 listed), break-even 2.90M"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -990,
-   "text": "Refining Stone ask 990 (42 listed), under your 2,200 line. Cleared –––, 26 gone in 4h."
+   "value": -899,
+   "text": "Refining Stone ask 899 (44 listed), under your 2,200 line. Cleared –––, 26 gone in 4.2h."
   },
   {
    "key": "above:110440012",
    "type": "sell",
    "title": "Expert's Splendent Yggdrasil Bow",
    "value": 4200000,
-   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.20M in the last 4h (ask now 4.40M, 11 listed), over your 3.30M line. sell"
+   "text": "Expert's Splendent Yggdrasil Bow cleared at 4.20M in the last 4.2h (ask now 4.40M, 9 listed), over your 3.30M line. sell"
   },
   {
    "key": "above:310330013",
    "type": "sell",
    "title": "Artisan's Splendent Sapphire Ring",
-   "value": 14600000,
-   "text": "Artisan's Splendent Sapphire Ring cleared at 14.60M in the last 4h (ask now 12.22M, 13 listed), over your 12.00M line. sell"
+   "value": 14429999,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.43M in the last 4.2h (ask now 13.00M, 10 listed), over your 12.00M line. sell"
   }
  ]
 }
