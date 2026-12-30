@@ -1,14 +1,6 @@
 [
  {
   "at": "2026-11-24T11:22:49.007Z",
-  "key": "recipe:412074001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Cloak",
-  "value": 426007.97222222225,
-  "text": "Artisan's Orichalcum Cloak (tailoring 40): +426.0k per craft, 51% ROI, cost 841.2k, 7 cleared in 4.2h, Splendent 7.11M (6 listed), break-even 3.38M"
- },
- {
-  "at": "2026-11-24T11:22:49.007Z",
   "key": "below:610530005",
   "type": "buy",
   "title": "Expert's Refining Stone",
@@ -3998,5 +3990,13 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 13250000,
   "text": "Artisan's Splendent Sapphire Ring cleared at 13.25M in the last 4h (ask now 14.50M, 4 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-30T22:20:38.635Z",
+  "key": "recipe:213034001",
+  "type": "recipe",
+  "title": "Artisan's Sapphire Ring",
+  "value": 541231.0131222219,
+  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +541.2k per craft, 23% ROI, cost 2.33M, 9 cleared in 4h, Splendent 14.50M (4 listed), break-even 10.66M"
  }
 ]
