@@ -1,30 +1,6 @@
 [
  {
   "at": "2026-11-24T01:29:55.814Z",
-  "key": "recipe:412014001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Breastplate",
-  "value": 795763.25,
-  "text": "Artisan's Orichalcum Breastplate (tailoring 30): +795.8k per craft, 60% ROI, cost 1.34M, 7 cleared in 4.2h, Splendent 9.00M (2 listed), break-even 5.13M"
- },
- {
-  "at": "2026-11-24T01:29:55.814Z",
-  "key": "recipe:213034001",
-  "type": "recipe",
-  "title": "Artisan's Sapphire Ring",
-  "value": 223603.97746666637,
-  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +223.6k per craft, 21% ROI, cost 1.08M, 31 cleared in 4.2h, Splendent 6.65M (14 listed), break-even 4.84M"
- },
- {
-  "at": "2026-11-24T01:29:55.814Z",
-  "key": "recipe:213024001",
-  "type": "recipe",
-  "title": "Artisan's Diamond Earrings",
-  "value": 397670.6061962964,
-  "text": "Artisan's Diamond Earrings (jewelcrafting 35): +397.7k per craft, 30% ROI, cost 1.31M, 22 cleared in 4.2h, Splendent 8.20M (10 listed), break-even 5.89M"
- },
- {
-  "at": "2026-11-24T01:29:55.814Z",
   "key": "recipe:211044001",
   "type": "recipe",
   "title": "Artisan's Yggdrasil Bow",
@@ -3998,5 +3974,29 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 13200000,
   "text": "Artisan's Splendent Sapphire Ring cleared at 13.20M in the last 4.2h (ask now 12.20M, 12 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2026-12-30T00:54:18.642Z",
+  "key": "recipe:213035001",
+  "type": "recipe",
+  "title": "Expert's Sapphire Ring",
+  "value": 126707.3136222222,
+  "text": "Expert's Sapphire Ring (jewelcrafting 15): +126.7k per craft, 65% ROI, cost 193.9k, 15 cleared in 4.2h, Splendent 2.00M (10 listed), break-even 900.1k"
+ },
+ {
+  "at": "2026-12-30T00:54:18.642Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -983,
+  "text": "Refining Stone ask 983 (24 listed), under your 2,200 line. Cleared 800–988, 23 gone in 4.2h."
+ },
+ {
+  "at": "2026-12-30T00:54:18.642Z",
+  "key": "above:110440012",
+  "type": "sell",
+  "title": "Expert's Splendent Yggdrasil Bow",
+  "value": 3999985,
+  "text": "Expert's Splendent Yggdrasil Bow cleared at 4.00M in the last 4.2h (ask now 4.40M, 9 listed), over your 3.30M line. sell"
  }
 ]
