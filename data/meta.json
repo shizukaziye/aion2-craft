@@ -1,13 +1,13 @@
 {
- "baked_at": "2026-12-30T22:10:00Z",
+ "baked_at": "2026-12-31T02:47:32Z",
  "servers": {
   "11102": {
-   "items": 1035,
-   "history": 260,
+   "items": 1037,
+   "history": 258,
    "has_sales": false
   },
   "11304": {
-   "items": 1066,
+   "items": 1067,
    "history": 0,
    "has_sales": true
   },
