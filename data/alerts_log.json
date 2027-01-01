@@ -1,54 +1,6 @@
 [
  {
   "at": "2026-11-26T19:52:09.645Z",
-  "key": "recipe:111065001",
-  "type": "recipe",
-  "title": "Expert's Orichalcum Mace",
-  "value": 110764.02933333337,
-  "text": "Expert's Orichalcum Mace (blacksmithing 15): +110.8k per craft, 63% ROI, cost 175.1k, 14 cleared in 4.2h, Splendent 950.0k (4 listed), break-even 415.5k"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
-  "key": "recipe:213035001",
-  "type": "recipe",
-  "title": "Expert's Sapphire Ring",
-  "value": 178429.9300222222,
-  "text": "Expert's Sapphire Ring (jewelcrafting 15): +178.4k per craft, 186% ROI, cost 95.7k, 6 cleared in 3.7h, Splendent 1.29M (6 listed), break-even 405.2k"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
-  "key": "recipe:213034001",
-  "type": "recipe",
-  "title": "Artisan's Sapphire Ring",
-  "value": 516812.8305592593,
-  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +516.8k per craft, 55% ROI, cost 934.1k, 15 cleared in 4h, Splendent 6.80M (16 listed), break-even 4.15M"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
-  "key": "recipe:412074001",
-  "type": "recipe",
-  "title": "Artisan's Orichalcum Cloak",
-  "value": 464813.4553185182,
-  "text": "Artisan's Orichalcum Cloak (tailoring 40): +464.8k per craft, 37% ROI, cost 1.25M, 6 cleared in 4.2h, Splendent 6.80M (2 listed), break-even 4.40M"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
-  "key": "below:610530005",
-  "type": "buy",
-  "title": "Expert's Refining Stone",
-  "value": -22221,
-  "text": "Expert's Refining Stone ask 22.2k (62 listed), under your 55.0k line. Cleared 20.0k–31.2k, 58 gone in 4.2h. 5 per Expert's bow or spellbook"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
-  "key": "below:610530008",
-  "type": "buy",
-  "title": "Artisan's Refining Stone",
-  "value": -89999,
-  "text": "Artisan's Refining Stone ask 90.0k (51 listed), under your 450.0k line. Cleared 97.0k–130.0k, 56 gone in 4.2h. 5 per Artisan's craft"
- },
- {
-  "at": "2026-11-26T19:52:09.645Z",
   "key": "below:610530001",
   "type": "buy",
   "title": "Refining Stone",
@@ -3998,5 +3950,53 @@
   "title": "Artisan's Splendent Sapphire Ring",
   "value": 14499986,
   "text": "Artisan's Splendent Sapphire Ring cleared at 14.50M in the last 4.2h (ask now 15.50M, 20 listed), over your 12.00M line. sell"
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "recipe:213034001",
+  "type": "recipe",
+  "title": "Artisan's Sapphire Ring",
+  "value": 987809.3199222223,
+  "text": "Artisan's Sapphire Ring (jewelcrafting 30): +987.8k per craft, 43% ROI, cost 2.29M, 13 cleared in 4h, Splendent 15.30M (19 listed), break-even 10.62M"
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "recipe:213035001",
+  "type": "recipe",
+  "title": "Expert's Sapphire Ring",
+  "value": 170107.85393333333,
+  "text": "Expert's Sapphire Ring (jewelcrafting 15): +170.1k per craft, 94% ROI, cost 181.3k, 6 cleared in 3.8h, Splendent 2.40M (2 listed), break-even 783.5k"
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "recipe:213015001",
+  "type": "recipe",
+  "title": "Expert's Ruby Necklace",
+  "value": 114049.91666666669,
+  "text": "Expert's Ruby Necklace (jewelcrafting 25): +114.0k per craft, 28% ROI, cost 405.5k, 10 cleared in 4h, Splendent 2.98M (10 listed), break-even 1.71M"
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "below:610530001",
+  "type": "buy",
+  "title": "Refining Stone",
+  "value": -749,
+  "text": "Refining Stone ask 749 (18 listed), under your 2,200 line. Cleared 400–800, 24 gone in 4h."
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "below:610530014",
+  "type": "buy",
+  "title": "Spiritstone",
+  "value": -1188,
+  "text": "Spiritstone ask 1,188 (2 listed), under your 3,000 line. Cleared 1,111–1,188, 11 gone in 4h."
+ },
+ {
+  "at": "2027-01-01T08:34:13.190Z",
+  "key": "below:110550014",
+  "type": "buy",
+  "title": "Splendent Truth Spellbook",
+  "value": -145000,
+  "text": "Splendent Truth Spellbook ask 145.0k (24 listed), under your 150.0k line. Cleared 70.0k–145.0k, 13 gone in 4h. Expert's spellbook input, own cost ~186k"
  }
 ]
