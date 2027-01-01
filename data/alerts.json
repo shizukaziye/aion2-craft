@@ -1,64 +1,50 @@
 {
- "at": "2027-01-01T17:34:56.978Z",
+ "at": "2027-01-01T23:52:59.517Z",
  "server": 11102,
  "serverName": "Nezekan",
- "baked_at": "2027-01-01T17:29:50Z",
+ "baked_at": "2027-01-01T23:45:36Z",
  "current": [
   {
    "key": "recipe:213035001",
    "type": "recipe",
    "title": "Expert's Sapphire Ring",
-   "value": 160028.6456,
-   "text": "Expert's Sapphire Ring (jewelcrafting 15): +160.0k per craft, 82% ROI, cost 194.6k, 6 cleared in 3.8h, Splendent 2.20M (5 listed), break-even 831.2k"
-  },
-  {
-   "key": "recipe:211105001",
-   "type": "recipe",
-   "title": "Expert's Yggdrasil Staff",
-   "value": 154257.15519999992,
-   "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +154.3k per craft, 25% ROI, cost 610.3k, 7 cleared in 4h, Splendent 3.69M (5 listed), break-even 2.77M"
-  },
-  {
-   "key": "recipe:213034001",
-   "type": "recipe",
-   "title": "Artisan's Sapphire Ring",
-   "value": 663597.6825333331,
-   "text": "Artisan's Sapphire Ring (jewelcrafting 30): +663.6k per craft, 28% ROI, cost 2.36M, 16 cleared in 4h, Splendent 14.00M (18 listed), break-even 10.86M"
+   "value": 152531.66666666666,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +152.5k per craft, 65% ROI, cost 236.1k, 6 cleared in 4h, Splendent 2.40M (2 listed), break-even 1.03M"
   },
   {
    "key": "recipe:213015001",
    "type": "recipe",
    "title": "Expert's Ruby Necklace",
-   "value": 156044.0127777778,
-   "text": "Expert's Ruby Necklace (jewelcrafting 25): +156.0k per craft, 43% ROI, cost 363.5k, 10 cleared in 4h, Splendent 2.99M (6 listed), break-even 1.51M"
-  },
-  {
-   "key": "recipe:111085001",
-   "type": "recipe",
-   "title": "Expert's Orichalcum Guard",
-   "value": 114347.31833333336,
-   "text": "Expert's Orichalcum Guard (blacksmithing 20): +114.3k per craft, 23% ROI, cost 499.2k, 12 cleared in 4h, Splendent 2.80M (2 listed), break-even 1.96M"
+   "value": 237641.68184444442,
+   "text": "Expert's Ruby Necklace (jewelcrafting 25): +237.6k per craft, 57% ROI, cost 414.5k, 10 cleared in 4.2h, Splendent 2.99M (5 listed), break-even 1.75M"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -748,
-   "text": "Refining Stone ask 748 (19 listed), under your 2,200 line. Cleared 400–800, 23 gone in 4h."
+   "value": -744,
+   "text": "Refining Stone ask 744 (18 listed), under your 2,200 line. Cleared 499–800, 19 gone in 4.2h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
    "value": -1188,
-   "text": "Spiritstone ask 1,188 (2 listed), under your 3,000 line. Cleared 663–1,188, 13 gone in 4h."
+   "text": "Spiritstone ask 1,188 (2 listed), under your 3,000 line. Cleared 663–1,188, 10 gone in 4.2h."
   },
   {
    "key": "below:110550014",
    "type": "buy",
    "title": "Splendent Truth Spellbook",
    "value": -145000,
-   "text": "Splendent Truth Spellbook ask 145.0k (23 listed), under your 150.0k line. Cleared 70.0k–145.0k, 12 gone in 4h. Expert's spellbook input, own cost ~186k"
+   "text": "Splendent Truth Spellbook ask 145.0k (15 listed), under your 150.0k line. Cleared 70.0k–145.0k, 22 gone in 4.2h. Expert's spellbook input, own cost ~186k"
+  },
+  {
+   "key": "above:310330013",
+   "type": "sell",
+   "title": "Artisan's Splendent Sapphire Ring",
+   "value": 14750000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.75M in the last 4.2h (ask now 15.30M, 19 listed), over your 12.00M line. sell"
   }
  ],
  "fresh": [
@@ -66,57 +52,43 @@
    "key": "recipe:213035001",
    "type": "recipe",
    "title": "Expert's Sapphire Ring",
-   "value": 160028.6456,
-   "text": "Expert's Sapphire Ring (jewelcrafting 15): +160.0k per craft, 82% ROI, cost 194.6k, 6 cleared in 3.8h, Splendent 2.20M (5 listed), break-even 831.2k"
-  },
-  {
-   "key": "recipe:211105001",
-   "type": "recipe",
-   "title": "Expert's Yggdrasil Staff",
-   "value": 154257.15519999992,
-   "text": "Expert's Yggdrasil Staff (jewelcrafting 15): +154.3k per craft, 25% ROI, cost 610.3k, 7 cleared in 4h, Splendent 3.69M (5 listed), break-even 2.77M"
-  },
-  {
-   "key": "recipe:213034001",
-   "type": "recipe",
-   "title": "Artisan's Sapphire Ring",
-   "value": 663597.6825333331,
-   "text": "Artisan's Sapphire Ring (jewelcrafting 30): +663.6k per craft, 28% ROI, cost 2.36M, 16 cleared in 4h, Splendent 14.00M (18 listed), break-even 10.86M"
+   "value": 152531.66666666666,
+   "text": "Expert's Sapphire Ring (jewelcrafting 15): +152.5k per craft, 65% ROI, cost 236.1k, 6 cleared in 4h, Splendent 2.40M (2 listed), break-even 1.03M"
   },
   {
    "key": "recipe:213015001",
    "type": "recipe",
    "title": "Expert's Ruby Necklace",
-   "value": 156044.0127777778,
-   "text": "Expert's Ruby Necklace (jewelcrafting 25): +156.0k per craft, 43% ROI, cost 363.5k, 10 cleared in 4h, Splendent 2.99M (6 listed), break-even 1.51M"
-  },
-  {
-   "key": "recipe:111085001",
-   "type": "recipe",
-   "title": "Expert's Orichalcum Guard",
-   "value": 114347.31833333336,
-   "text": "Expert's Orichalcum Guard (blacksmithing 20): +114.3k per craft, 23% ROI, cost 499.2k, 12 cleared in 4h, Splendent 2.80M (2 listed), break-even 1.96M"
+   "value": 237641.68184444442,
+   "text": "Expert's Ruby Necklace (jewelcrafting 25): +237.6k per craft, 57% ROI, cost 414.5k, 10 cleared in 4.2h, Splendent 2.99M (5 listed), break-even 1.75M"
   },
   {
    "key": "below:610530001",
    "type": "buy",
    "title": "Refining Stone",
-   "value": -748,
-   "text": "Refining Stone ask 748 (19 listed), under your 2,200 line. Cleared 400–800, 23 gone in 4h."
+   "value": -744,
+   "text": "Refining Stone ask 744 (18 listed), under your 2,200 line. Cleared 499–800, 19 gone in 4.2h."
   },
   {
    "key": "below:610530014",
    "type": "buy",
    "title": "Spiritstone",
    "value": -1188,
-   "text": "Spiritstone ask 1,188 (2 listed), under your 3,000 line. Cleared 663–1,188, 13 gone in 4h."
+   "text": "Spiritstone ask 1,188 (2 listed), under your 3,000 line. Cleared 663–1,188, 10 gone in 4.2h."
   },
   {
    "key": "below:110550014",
    "type": "buy",
    "title": "Splendent Truth Spellbook",
    "value": -145000,
-   "text": "Splendent Truth Spellbook ask 145.0k (23 listed), under your 150.0k line. Cleared 70.0k–145.0k, 12 gone in 4h. Expert's spellbook input, own cost ~186k"
+   "text": "Splendent Truth Spellbook ask 145.0k (15 listed), under your 150.0k line. Cleared 70.0k–145.0k, 22 gone in 4.2h. Expert's spellbook input, own cost ~186k"
+  },
+  {
+   "key": "above:310330013",
+   "type": "sell",
+   "title": "Artisan's Splendent Sapphire Ring",
+   "value": 14750000,
+   "text": "Artisan's Splendent Sapphire Ring cleared at 14.75M in the last 4.2h (ask now 15.30M, 19 listed), over your 12.00M line. sell"
   }
  ]
 }
