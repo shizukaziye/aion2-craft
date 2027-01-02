@@ -1,13 +1,12 @@
-**Nezekan** · data 2027-01-02T06:32:01Z · 9 active, 9 new
+**Nezekan** · data 2027-01-02T14:35:11Z · 8 active, 8 new
 
-- **RECIPE** Expert's Yggdrasil Staff (jewelcrafting 15): +192.8k per craft, 34% ROI, cost 571.7k, 9 cleared in 4h, Splendent 3.69M (5 listed), break-even 2.59M
-- **RECIPE** Expert's Ruby Necklace (jewelcrafting 25): +265.7k per craft, 76% ROI, cost 348.9k, 14 cleared in 4h, Splendent 2.99M (2 listed), break-even 1.44M
-- **RECIPE** Expert's Sapphire Ring (jewelcrafting 15): +193.6k per craft, 101% ROI, cost 191.8k, 5 cleared in 4h, Splendent 2.50M (4 listed), break-even 833.2k
-- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +527.7k per craft, 21% ROI, cost 2.48M, 14 cleared in 4h, Splendent 15.00M (16 listed), break-even 11.50M
-- **RECIPE** Expert's Orichalcum Guard (blacksmithing 20): +133.8k per craft, 28% ROI, cost 473.4k, 8 cleared in 4h, Splendent 3.50M (6 listed), break-even 1.87M
-- **BUY** Refining Stone ask 700 (12 listed), under your 2,200 line. Cleared 699–800, 20 gone in 4h.
-- **BUY** Spiritstone ask 579 (4 listed), under your 3,000 line. Cleared 663–1,188, 8 gone in 4h.
-- **BUY** Splendent Truth Spellbook ask 100.0k (15 listed), under your 150.0k line. Cleared –––, 16 gone in 4h. Expert's spellbook input, own cost ~186k
-- **SELL** Artisan's Splendent Sapphire Ring cleared at 14.75M in the last 4h (ask now 15.00M, 16 listed), over your 12.00M line. sell
+- **RECIPE** Expert's Ruby Necklace (jewelcrafting 25): +227.2k per craft, 62% ROI, cost 367.1k, 10 cleared in 2.8h, Splendent 3.30M (6 listed), break-even 1.62M
+- **RECIPE** Expert's Sapphire Ring (jewelcrafting 15): +182.4k per craft, 90% ROI, cost 203.1k, 6 cleared in 4h, Splendent 2.10M (12 listed), break-even 886.6k
+- **RECIPE** Artisan's Sapphire Ring (jewelcrafting 30): +647.2k per craft, 27% ROI, cost 2.37M, 11 cleared in 4h, Splendent 14.90M (18 listed), break-even 10.94M
+- **BUY** Refining Stone ask 700 (10 listed), under your 2,200 line. Cleared 700–800, 25 gone in 4h.
+- **BUY** Spiritstone ask 888 (3 listed), under your 3,000 line. Cleared 579–1,188, 11 gone in 4h.
+- **BUY** Splendent Truth Spellbook ask 150.0k (2 listed), under your 150.0k line. Cleared 100.0k–150.0k, 30 gone in 4h. Expert's spellbook input, own cost ~186k
+- **SELL** Expert's Splendent Yggdrasil Bow cleared at 3.78M in the last 3.5h (ask now –, 0 listed), over your 3.30M line. sell
+- **SELL** Artisan's Splendent Sapphire Ring cleared at 14.75M in the last 4h (ask now 14.90M, 18 listed), over your 12.00M line. sell
 
 https://shizukaziye.github.io/aion2-craft/#alerts
